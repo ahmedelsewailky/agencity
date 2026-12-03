@@ -8,14 +8,6 @@
     <!-- Page title -->
     <title>Agencity - HTML5 Templates</title>
 
-    <script>
-        (function () {
-            var saved = localStorage.getItem("theme");
-            var system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-            document.documentElement.setAttribute("data-theme", saved || system);
-        })();
-    </script>
-
     <!-- Css files & libraries -->
     <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/fonts/font-faces.css">
@@ -33,9 +25,44 @@
     </div>
 
 
+
+    <!-- ===== Preloader ===== -->
+    <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading">
+
+        <div class="preloader-strips" aria-hidden="true">
+            <span class="preloader-strip" style="--i:0"></span>
+            <span class="preloader-strip" style="--i:1"></span>
+            <span class="preloader-strip" style="--i:2"></span>
+            <span class="preloader-strip" style="--i:3"></span>
+            <span class="preloader-strip" style="--i:4"></span>
+        </div>
+
+        <div class="preloader-content">
+            <div class="preloader-meta">
+                <span class="preloader-meta-item">Digital Agency</span>
+                <span class="preloader-meta-item"><span class="preloader-dot">●</span> Loading</span>
+                <span class="preloader-meta-item">© 2026</span>
+            </div>
+
+            <div class="preloader-footer">
+                <div class="preloader-brand" id="preloaderBrand" aria-hidden="true"></div>
+                <div class="preloader-counter">
+                    <span class="preloader-counter-value" id="preloaderCount">0</span>
+                    <sup class="preloader-counter-symbol">%</sup>
+                </div>
+            </div>
+        </div>
+
+        <div class="preloader-progress">
+            <span class="preloader-progress-bar" id="preloaderBar"></span>
+        </div>
+    </div><!-- ./preloader -->
+
+
     <!-- Javascript files & libraries -->
     <script src="assets/libs/jquery/jquery.min.js"></script>
     <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/preloader.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 
