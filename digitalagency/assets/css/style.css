@@ -85,7 +85,179 @@ p {
 }
 
 
-/* ============================================================================= PRELOADER ===== */
+/* =============================================================================    TOPBAR ===== */
+/* Topbar */
+.topbar {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+/* Template brand */
+.template-brand {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.brand-icon {
+    flex-shrink: 0;
+}
+
+.brand-text {
+    flex-grow: 1;
+    line-height: 16px;
+}
+
+.brand-name {
+    display: block;
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.brand-tagline {
+    font-size: 14px;
+}
+
+/* Contact items */
+.contact-info {
+    display: flex;
+    justify-content: space-around;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-item-icon {
+    --size: 36px;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    display: inline-grid;
+    place-content: center;
+    background-color: var(--light);
+    flex-shrink: 0;
+}
+
+.contact-item-icon svg {
+    width: 18px;
+    height: 16px;
+}
+
+.contact-item-details {
+    flex-grow: 1;
+}
+
+.item-label {
+    display: block;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+}
+
+.item-value {
+    font-weight: 600;
+}
+
+@media screen and (max-width: 767px) {
+    .contact-info {
+        flex-direction: column;
+        gap: 16px;
+        margin-block: 12px;
+    }
+
+    .item-label {
+        font-size: 12px;
+    }
+    
+    .item-value {
+        font-size: 14px;
+    }
+}
+
+/* =============================================================================    GLOBALE IN WHOLE ===== */
+.btn {
+    --bs-btn-padding-x: 12px;
+    --bs-btn-padding-y: 10px;
+    --bs-btn-font-family: "Space Grotesk", sans-serif;
+    --bs-btn-font-size: 14px;
+    --bs-btn-font-weight: 500;
+    --bs-btn-line-height: 1.5;
+    --bs-btn-border-width: 2px;
+    --bs-btn-border-color: transparent;
+    --bs-btn-border-radius: 0;
+    --bs-btn-box-shadow: none;
+    --bs-btn-disabled-opacity: 0.65;
+    --bs-btn-focus-box-shadow: none;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: inherit;
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: transparent;
+    --bs-btn-hover-color: var(--dark);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-active-color: var(--accent);
+    --bs-btn-active-bg: var(--light);
+    --bs-btn-active-border-color: var(--accent);
+    --bs-btn-disabled-color: rgb(var(--accent-rgb) / 50%);
+    --bs-btn-disabled-bg: rgb(var(--accent-rgb) / 10%);
+    --bs-btn-disabled-border-color: rgb(var(--accent-rgb) / 20%);
+    --bs-gradient: none;
+}
+
+.btn-switch-text {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-switch-text .btn-text-wrap {
+    display: inline-block;
+    overflow: hidden;
+    line-height: 1.5;
+}
+
+.btn-switch-text .btn-text {
+    display: inline-block;
+    position: relative;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-switch-text .btn-text::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 100%;
+}
+
+.btn-switch-text:hover .btn-text,
+.btn-switch-text:focus-visible .btn-text {
+    transform: translateY(-100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-switch-text .btn-text {
+        transition: none;
+    }
+}
+
+.btn:has(svg):hover svg {
+    transform: rotate(-45deg);
+}
+
+.btn svg {
+    transition: 0.3s ease;
+}
+
+/* =============================================================================    PRELOADER ===== */
 .preloader {
     position: fixed;
     inset: 0;
