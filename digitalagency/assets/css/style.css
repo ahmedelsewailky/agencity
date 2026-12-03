@@ -1,4 +1,85 @@
+:root {
+    /* ===== Colors (HEX) ===== */
+    --dark: #252522;
+    --light: #F4F3EF;
+    --accent: #E87550;
+
+    /* ===== Colors (RGB channels) ===== */
+    --dark-rgb: 37 37 34;
+    --light-rgb: 244 243 239;
+    --accent-rgb: 232 117 80;
+
+    /* ===== Borders ===== */
+    --border-light: #DBDAD6;
+    --border-light-rgb: 219 218 214;
+    --border-dark: #444441;
+    --border-dark-rgb: 68 68 65;
+
+    /* ===== Surface ===== */
+    --surface-light: var(--light);
+    --surface-light-rgb: var(--light-rgb);
+    --surface-dark: #2F2F2B;
+    --surface-dark-rgb: 47 47 43;
+
+    /* ===== Muted ===== */
+    --muted-light: #6B6A64;
+    --muted-light-rgb: 107 106 100;
+    --muted-dark: #A3A29B;
+    --muted-dark-rgb: 163 162 155;
+
+    /* ===== Fonts ===== */
+    --font-body: "Onest", sans-serif;
+    --font-heading: "Space Grotesk", sans-serif;
+    --font-alt: "Rajdhani", sans-serif;
+}
+
+/* ===== Light (default) ===== */
+:root,
+[data-theme="light"] {
+    color-scheme: light;
+    --bg: #FFFFFF;
+    --bg-rgb: 255 255 255;
+    --text: var(--dark);
+    --text-rgb: var(--dark-rgb);
+    --border: var(--border-light);
+    --border-rgb: var(--border-light-rgb);
+    --text-muted: var(--muted-light);
+    --text-muted-rgb: var(--muted-light-rgb);
+    --surface: var(--surface-light);
+    --surface-rgb: var(--surface-light-rgb);
+}
+
+/* ===== Dark ===== */
+[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: var(--dark);
+    --bg-rgb: var(--dark-rgb);
+    --text: var(--light);
+    --text-rgb: var(--light-rgb);
+    --border: var(--border-dark);
+    --border-rgb: var(--border-dark-rgb);
+    --text-muted: var(--muted-dark);
+    --text-muted-rgb: var(--muted-dark-rgb);
+    --surface: var(--surface-dark);
+    --surface-rgb: var(--surface-dark-rgb);
+}
+
 body {
-    font-family: "Onest", sans-serif;
-    font-size: 15px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    font-family: var(--font-heading);
+}
+
+p {
+    margin: 0;
 }
