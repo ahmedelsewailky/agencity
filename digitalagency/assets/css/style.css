@@ -188,6 +188,7 @@ a {
 /* =============================================================================    NAVBAR ===== */
 .navbar {
     border-bottom: 1px solid var(--border);
+    padding: 0;
 }
 
 .navbar>.container {
@@ -236,10 +237,26 @@ a {
     .navbar .dropdown:not(:hover):not(:has(:focus-visible))>.dropdown-menu.show {
         display: none;
     }
+
+    .navbar .dropdown:hover>.dropdown-toggle::after {
+        transform: rotate(180deg);
+    }
 }
 
 .navbar .dropdown-toggle::after {
     margin-inline-start: 8px;
+    transition: transform 0.2s ease;
+}
+
+.canvas-icon-button {
+    background: transparent;
+    border: none;
+    display: grid;
+    place-content: center;
+    border-left: 1px solid var(--border);
+    height: 100%;
+    padding: 16px 24px;
+    color: var(--dark);
 }
 
 /* =============================================================================    BS: DROPDOWN MENU ===== */
@@ -247,7 +264,7 @@ a {
     --bs-border-radius: 6px;
     --bs-dropdown-item-border-radius: var(--bs-border-radius);
     --bs-dropdown-zindex: 1000;
-    --bs-dropdown-min-width: 12rem;
+    --bs-dropdown-min-width: 208px;
     --bs-dropdown-padding-x: 8px;
     --bs-dropdown-padding-y: 6px;
     --bs-dropdown-spacer: 0;
@@ -264,7 +281,7 @@ a {
     --bs-dropdown-link-active-color: var(--accent);
     --bs-dropdown-link-active-bg: transparent;
     --bs-dropdown-item-padding-x: 20px;
-    --bs-dropdown-item-padding-y: 8px;
+    --bs-dropdown-item-padding-y: 10px;
     box-shadow: var(--bs-dropdown-box-shadow);
 }
 
@@ -285,6 +302,7 @@ a {
     align-items: center;
     transition: all 0.3s ease;
 }
+
 .dropdown-item:hover,
 .dropdown-item.active,
 .dropdown-item.active:hover,
@@ -300,13 +318,14 @@ a {
     bottom: -1px;
     width: 80%;
     height: 1px;
-    border-bottom:1px dashed var(--border);
+    border-bottom: 1px dashed var(--border);
     left: 50%;
 }
 
 .dropdown-menu li:last-child .dropdown-item::after {
     content: none;
 }
+
 /* =============================================================================    BS: BADGES ===== */
 .badge {
     --bs-badge-padding-x: 6px;
@@ -317,6 +336,68 @@ a {
     --bs-badge-border-radius: 2px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
+}
+
+/* =============================================================================    BS: OFFCANVAS ===== */
+.offcanvas-header {
+    border-bottom: 1px solid var(--border);
+}
+
+.offcanvas-title-label {
+    font-size: 14px;
+    text-transform: capitalize;
+    position: relative;
+}
+
+.offcanvas-title-label::before {
+    content: '';
+    display: inline-block;
+    vertical-align: 2px;
+    width: 6px;
+    height: 6px;
+    border-radius: 10px;
+    background-color: var(--border);
+    margin-inline-end: 6px;
+}
+
+.offcanvas-title {
+    font-size: 24px;
+    text-transform: capitalize;
+    margin: 8px 0 8px;
+}
+
+.offcanvas-info-section p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.offcanvas .contact-item {
+    flex-direction: column;
+    align-items: start;
+    padding: 8px 18px;
+    background-color: var(--light);
+    margin-bottom: 6px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    gap: 4px;
+}
+
+.offcanvas-footer {
+    padding: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.offcanvas ul.social-links {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.offcanvas ul.social-links a:hover {
+    color: var(--accent);
 }
 
 /* =============================================================================    BS: BUTTONS ===== */
