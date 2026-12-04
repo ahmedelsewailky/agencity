@@ -17,12 +17,13 @@
 <body>
     <div id="app">
         <div class="app-wrapper">
+            <!-- ===================================    TOPBAR -->
             <div class="topbar">
                 <div class="topbar-inner">
                     <div class="container">
                         <div class="row">
                             <div class="col-lg-2 align-self-center">
-                                <div class="template-brand">
+                                <a href="home-1.html" class="template-brand">
                                     <div class="brand-icon">
                                         <img src="assets/img/logo/logo.png" width="40" height="40" alt="Agencity">
                                     </div>
@@ -30,7 +31,7 @@
                                         <span class="brand-name">Agencity</span>
                                         <span class="brand-tagline">Digital Agency</span>
                                     </div>
-                                </div>
+                                </a>
                             </div>
 
                             <div class="col-lg-8 my-3 my-lg-0">
@@ -93,8 +94,8 @@
                                 <a href="#" class="btn btn-outline-primary btn-switch-text">
                                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                         xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                        <path d="M7 12H17M17 12L13 8M17 12L13 16" stroke="currentColor" stroke-width="1.5"
-                                            stroke-linecap="round" stroke-linejoin="round" />
+                                        <path d="M7 12H17M17 12L13 8M17 12L13 16" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
 
                                     <span class="btn-text-wrap">
@@ -106,6 +107,75 @@
                     </div>
                 </div>
             </div>
+
+            <!-- ===================================    NAVBAR -->
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle ps-lg-0" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Home
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item active" aria-current="page" href="home-1.html">Digital Agency</a></li>
+                                    <li><a class="dropdown-item" href="home-2.html">Marketing Agency</a></li>
+                                    <li><a class="dropdown-item" href="home-3.html">Studio Agency <span class="badge text-bg-dark">Hot</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="pages/about.html">About</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Pages
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Pricing</a></li>
+                                    <li><a class="dropdown-item" href="#">Team</a></li>
+                                    <li><a class="dropdown-item" href="#">Team Details</a></li>
+                                    <li><a class="dropdown-item" href="#">Faq's</a></li>
+                                    <li><a class="dropdown-item" href="#">Error Page</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="pages/services.html">Services</a></li>
+                                    <li><a class="dropdown-item" href="pages/service-detail.html">Service Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Blog
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="pages/blog.html">Blog</a></li>
+                                    <li><a class="dropdown-item" href="pages/blog-detail.html">Blog Details</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="pages/contact.html">Contact</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
         </div>
     </div>
 

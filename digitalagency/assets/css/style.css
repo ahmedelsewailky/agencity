@@ -3,6 +3,7 @@
     --dark: #252522;
     --light: #F4F3EF;
     --accent: #E87550;
+    --white: #FFFFFF;
 
     /* ----- Colors (RGB channels) ----- */
     --dark-rgb: 37 37 34;
@@ -31,13 +32,17 @@
     --font-body: "Onest", sans-serif;
     --font-heading: "Space Grotesk", sans-serif;
     --font-alt: "Rajdhani", sans-serif;
+
+    /* ----- Bootstrap Variables Modifications ----- */
+    --bs-border-radius: 0;
+
 }
 
 /* ----- Light (default) ----- */
 :root,
 [data-theme="light"] {
     color-scheme: light;
-    --bg: #FFFFFF;
+    --bg: var(--white);
     --bg-rgb: 255 255 255;
     --text: var(--dark);
     --text-rgb: var(--dark-rgb);
@@ -82,6 +87,11 @@ h6 {
 
 p {
     margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
 
@@ -169,13 +179,147 @@ p {
     .item-label {
         font-size: 12px;
     }
-    
+
     .item-value {
         font-size: 14px;
     }
 }
 
-/* =============================================================================    GLOBALE IN WHOLE ===== */
+/* =============================================================================    NAVBAR ===== */
+.navbar {
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar>.container {
+    position: relative;
+}
+
+.navbar .navbar-nav {
+    gap: 8px;
+}
+
+.navbar .nav-link {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link:focus-visible {
+    box-shadow: none;
+}
+
+.navbar .dropdown:has(> .dropdown-menu-full) {
+    position: static;
+}
+
+.navbar .dropdown .dropdown-menu-full {
+    --bs-dropdown-spacer: 0;
+    --bs-dropdown-border-width: 0;
+    --bs-dropdown-border-radius: 0;
+    inset-inline: calc(var(--bs-gutter-x, 1.5rem) * 0.5);
+    width: auto;
+}
+
+@media (min-width: 992px) and (hover: hover) and (pointer: fine) {
+    .navbar .dropdown-menu {
+        top: 100%;
+        inset-inline-start: 0;
+        margin-top: 0;
+    }
+
+    .navbar .dropdown:hover>.dropdown-menu,
+    .navbar .dropdown:has(:focus-visible)>.dropdown-menu {
+        display: block;
+    }
+
+    .navbar .dropdown:not(:hover):not(:has(:focus-visible))>.dropdown-menu.show {
+        display: none;
+    }
+}
+
+.navbar .dropdown-toggle::after {
+    margin-inline-start: 8px;
+}
+
+/* =============================================================================    BS: DROPDOWN MENU ===== */
+.dropdown-menu {
+    --bs-border-radius: 6px;
+    --bs-dropdown-item-border-radius: var(--bs-border-radius);
+    --bs-dropdown-zindex: 1000;
+    --bs-dropdown-min-width: 12rem;
+    --bs-dropdown-padding-x: 8px;
+    --bs-dropdown-padding-y: 6px;
+    --bs-dropdown-spacer: 0;
+    --bs-dropdown-font-size: 14px;
+    --bs-dropdown-color: inherit;
+    --bs-dropdown-bg: var(--white);
+    --bs-dropdown-border-color: transparent;
+    --bs-dropdown-divider-bg: var(--muted-light);
+    --bs-dropdown-divider-margin-y: 8px;
+    --bs-dropdown-box-shadow: -2px 2px 70px -25px rgb(0, 0, 0, 0.35);
+    --bs-dropdown-link-color: var(--bs-body-color);
+    --bs-dropdown-link-hover-bg: transparent;
+    --bs-dropdown-link-hover-color: var(--accent);
+    --bs-dropdown-link-active-color: var(--accent);
+    --bs-dropdown-link-active-bg: transparent;
+    --bs-dropdown-item-padding-x: 20px;
+    --bs-dropdown-item-padding-y: 8px;
+    box-shadow: var(--bs-dropdown-box-shadow);
+}
+
+.dropdown-menu::before {
+    position: absolute;
+    content: '';
+    top: -16px;
+    left: 6px;
+    border: 8px solid transparent;
+    border-bottom-color: var(--bs-dropdown-bg);
+}
+
+.dropdown-item {
+    gap: 10px;
+    display: flex;
+    position: relative;
+    margin-bottom: 2px;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.dropdown-item:hover,
+.dropdown-item.active,
+.dropdown-item.active:hover,
+.dropdown-item:active,
+.dropdown-item:active:hover {
+    padding-inline-start: 24px;
+}
+
+.dropdown-item::after {
+    content: '';
+    position: absolute;
+    transform: translateX(-50%);
+    bottom: -1px;
+    width: 80%;
+    height: 1px;
+    border-bottom:1px dashed var(--border);
+    left: 50%;
+}
+
+.dropdown-menu li:last-child .dropdown-item::after {
+    content: none;
+}
+/* =============================================================================    BS: BADGES ===== */
+.badge {
+    --bs-badge-padding-x: 6px;
+    --bs-badge-padding-y: 4px;
+    --bs-badge-font-size: 10px;
+    --bs-badge-font-weight: 500;
+    --bs-badge-color: #fff;
+    --bs-badge-border-radius: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* =============================================================================    BS: BUTTONS ===== */
 .btn {
     --bs-btn-padding-x: 12px;
     --bs-btn-padding-y: 10px;
@@ -395,7 +539,7 @@ p {
     right: 0;
     bottom: 0;
     height: 4px;
-    background: #ffffff29;
+    background: var(--white)29;
 }
 
 .preloader-progress-bar {
