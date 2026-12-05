@@ -10,3 +10,9 @@ if (toggle) {
     } catch (e) {}
   });
 }
+
+const tooltipElements = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+const options = { placement: "top" };
+tooltipElements.forEach((el) => {
+  new bootstrap.Tooltip(el, options);
+});
