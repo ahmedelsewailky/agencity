@@ -4,9 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agencity - Creative Digital Agency HTML5 Template">
 
     <!-- Page title -->
     <title>Agencity - Digital Agency HTML5 Templates</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/img/favicon/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/img/favicon/favicon-96x96.png" sizes="96x96">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="assets/img/favicon/site.webmanifest">
 
     <!-- Css files & libraries -->
     <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css">
@@ -18,156 +26,266 @@
 <body>
     <div id="app">
         <div class="app-wrapper">
-            <!-- ===================================    TOPBAR -->
-            <div class="topbar">
-                <div class="topbar-inner">
+            <header class="app-header">
+                <!-- ===================================    TOPBAR -->
+                <div class="topbar d-none d-lg-block">
+                    <div class="topbar-inner">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-2 align-self-center">
+                                    <a href="home-1.html" class="template-brand">
+                                        <div class="brand-icon">
+                                            <img src="assets/img/logo/logo.svg" width="40" height="40" alt="Agencity">
+                                        </div>
+                                        <div class="brand-text">
+                                            <span class="brand-name">Agencity</span>
+                                            <span class="brand-tagline">Digital Agency</span>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-8 my-lg-0">
+                                    <div class="contact-info">
+                                        <div class="contact-item">
+                                            <div class="contact-item-icon">
+                                                <i class="ag ag-phone-outline ag-md"></i>
+                                            </div>
+                                            <div class="contact-item-details">
+                                                <span class="item-label">Call Us:</span>
+                                                <span class="item-value">+20 123-456-789</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="contact-item">
+                                            <div class="contact-item-icon">
+                                                <i class="ag ag-mail-02 ag-md"></i>
+                                            </div>
+                                            <div class="contact-item-details">
+                                                <span class="item-label">Email Us:</span>
+                                                <span class="item-value">info@example.com</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="contact-item d-none d-xl-flex">
+                                            <div class="contact-item-icon">
+                                                <i class="ag ag-clock-outline-01 ag-lg"></i>
+                                            </div>
+                                            <div class="contact-item-details">
+                                                <span class="item-label">Working Time:</span>
+                                                <span class="item-value">Mon - Sat: 08:00 - 05:00</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-2 text-lg-end">
+                                    <a href="#" class="btn btn-outline-primary btn-switch-text">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                            <path d="M7 12H17M17 12L13 8M17 12L13 16" stroke="currentColor"
+                                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+
+                                        <span class="btn-text-wrap">
+                                            <span class="btn-text" data-text="get a quote">get a quote</span>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===================================    NAVBAR -->
+                <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
                     <div class="container">
-                        <div class="row">
-                            <div class="col-lg-2 align-self-center">
+                        <a href="home-1.html" class="navbar-brand template-brand d-lg-none">
+                            <div class="brand-icon">
+                                <img src="assets/img/logo/logo.svg" width="40" height="40" alt="Agencity">
+                            </div>
+                            <div class="brand-text">
+                                <span class="brand-name">Agencity</span>
+                                <span class="brand-tagline">Digital Agency</span>
+                            </div>
+                        </a>
+
+                        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasNavbarMenu" aria-controls="offcanvasNavbarMenu"
+                            aria-label="Toggle navigation">
+                            <i class="ag ag-menu-alt-05"></i>
+                        </button>
+
+                        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbarMenu" role="dialog"
+                            aria-labelledby="offcanvasNavbarLabel">
+                            <div class="offcanvas-header">
                                 <a href="home-1.html" class="template-brand">
                                     <div class="brand-icon">
-                                        <img src="assets/img/logo/logo.png" width="40" height="40" alt="Agencity">
+                                        <img src="assets/img/logo/logo.svg" width="40" height="40" alt="Agencity">
                                     </div>
                                     <div class="brand-text">
                                         <span class="brand-name">Agencity</span>
                                         <span class="brand-tagline">Digital Agency</span>
                                     </div>
                                 </a>
+
+                                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                    data-bs-target="#offcanvasNavbarMenu" aria-label="Close"></button>
                             </div>
 
-                            <div class="col-lg-8 d-none d-lg-block my-lg-0">
-                                <div class="contact-info">
-                                    <div class="contact-item">
-                                        <div class="contact-item-icon">
-                                            <i class="ag ag-phone-outline ag-md"></i>
-                                        </div>
-                                        <div class="contact-item-details">
-                                            <span class="item-label">Call Us:</span>
-                                            <span class="item-value">+20 123-456-789</span>
-                                        </div>
+                            <div class="offcanvas-body">
+                                <h5 class="offcanvas-title visually-hidden" id="offcanvasNavbarLabel">
+                                    Navigation Menu
+                                </h5>
+
+                                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                    <li class="nav-item dropdown">
+                                        <button class="nav-link dropdown-toggle ps-lg-0 active"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Home
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item active" aria-current="page"
+                                                    href="home-1.html">Digital
+                                                    Agency</a></li>
+                                            <li><a class="dropdown-item" href="home-2.html">Marketing Agency</a></li>
+                                            <li><a class="dropdown-item" href="home-3.html">Studio Agency <span
+                                                        class="badge text-bg-dark">Hot</span></a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="pages/about.html">About</a>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                            aria-expanded="false">
+                                            Pages
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Pricing</a></li>
+                                            <li><a class="dropdown-item" href="#">Team</a></li>
+                                            <li><a class="dropdown-item" href="#">Team Details</a></li>
+                                            <li><a class="dropdown-item" href="#">Faq's</a></li>
+                                            <li><a class="dropdown-item" href="#">Error Page</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                            aria-expanded="false">
+                                            Services
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="pages/services.html">Services</a></li>
+                                            <li><a class="dropdown-item" href="pages/service-detail.html">Service
+                                                    Details</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                            aria-expanded="false">
+                                            Blog
+                                        </button>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="pages/blog.html">Blog</a></li>
+                                            <li><a class="dropdown-item" href="pages/blog-detail.html">Blog Details</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="pages/contact.html">Contact</a>
+                                    </li>
+                                </ul>
+
+                                <div class="offcanvas-info-section d-lg-none">
+                                    <div class="offcanvas-title-label">
+                                        <span>a note to agencity</span>
                                     </div>
 
-                                    <div class="contact-item">
-                                        <div class="contact-item-icon">
-                                            <i class="ag ag-mail-02 ag-md"></i>
-                                        </div>
-                                        <div class="contact-item-details">
-                                            <span class="item-label">Email Us:</span>
-                                            <span class="item-value">info@example.com</span>
-                                        </div>
-                                    </div>
+                                    <h3 class="offcanvas-title">Get in touch</h3>
 
-                                    <div class="contact-item d-none d-xl-flex">
-                                        <div class="contact-item-icon">
-                                            <i class="ag ag-clock-outline-01 ag-lg"></i>
+                                    <p>Have a question, a partnership idea, or hunting for a thoughtful everyday staple?
+                                        Reach out—we’d love
+                                        to chat.</p>
+
+                                    <div class="contact-info-items">
+                                        <div class="contact-item">
+                                            <span class="item-label">Email</span>
+                                            <span class="item-value">hello@example.com</span>
                                         </div>
-                                        <div class="contact-item-details">
-                                            <span class="item-label">Working Time:</span>
-                                            <span class="item-value">Mon - Sat: 08:00 - 05:00</span>
+
+                                        <div class="contact-item">
+                                            <span class="item-label">Phone Number</span>
+                                            <span class="item-value">(+20) 123-456-789</span>
+                                        </div>
+
+                                        <div class="contact-item">
+                                            <span class="item-label">Address</span>
+                                            <span class="item-value">123 creative street, cairo, egypt</span>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="col-6 col-lg-2 text-end">
-                                <a href="#" class="btn btn-outline-primary btn-switch-text">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                        <path d="M7 12H17M17 12L13 8M17 12L13 16" stroke="currentColor"
-                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg>
+                            <div class="offcanvas-footer d-lg-none">
+                                <h3 class="offcanvas-title">stay connected</h3>
+                                <ul class="social-links">
+                                    <li>
+                                        <a href="https://facebook.com/ahmedelsewailky" target="_blank"
+                                            rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
+                                            <i class="ag ag-facebook ag-md"></i>
+                                        </a>
+                                    </li>
 
-                                    <span class="btn-text-wrap">
-                                        <span class="btn-text" data-text="get a quote">get a quote</span>
-                                    </span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                                    <li>
+                                        <a href="https://github.com/ahmedelsewailky" target="_blank"
+                                            rel="noopener noreferrer" title="Github" aria-label="Github">
+                                            <i class="ag ag-github ag-xmd"></i>
+                                        </a>
+                                    </li>
 
-            <!-- ===================================    NAVBAR -->
-            <nav class="navbar navbar-expand-lg">
-                <div class="container">
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle ps-lg-0 active" href="#" role="button"
-                                    data-bs-toggle="dropdown" aria-expanded="false">
-                                    Home
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item active" aria-current="page" href="home-1.html">Digital
-                                            Agency</a></li>
-                                    <li><a class="dropdown-item" href="home-2.html">Marketing Agency</a></li>
-                                    <li><a class="dropdown-item" href="home-3.html">Studio Agency <span
-                                                class="badge text-bg-dark">Hot</span></a></li>
-                                </ul>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="pages/about.html">About</a>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    Pages
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="#">Pricing</a></li>
-                                    <li><a class="dropdown-item" href="#">Team</a></li>
-                                    <li><a class="dropdown-item" href="#">Team Details</a></li>
-                                    <li><a class="dropdown-item" href="#">Faq's</a></li>
-                                    <li><a class="dropdown-item" href="#">Error Page</a></li>
-                                </ul>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    Services
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="pages/services.html">Services</a></li>
-                                    <li><a class="dropdown-item" href="pages/service-detail.html">Service Details</a>
+                                    <li>
+                                        <a href="https://behance.com" target="_blank" rel="noopener noreferrer"
+                                            title="behance" aria-label="behance">
+                                            <i class="ag ag-behance ag-xlg"></i>
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="https://pinterest.com/ahmedelsewailky" target="_blank"
+                                            rel="noopener noreferrer" title="pinterest" aria-label="pinterest">
+                                            <i class="ag ag-pinterest ag-xmd"></i>
+                                        </a>
                                     </li>
                                 </ul>
-                            </li>
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    Blog
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="pages/blog.html">Blog</a></li>
-                                    <li><a class="dropdown-item" href="pages/blog-detail.html">Blog Details</a></li>
-                                </ul>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="pages/contact.html">Contact</a>
-                            </li>
-                        </ul>
+                            </div>
+                        </div>
+
+                        <button class="canvas-icon-button d-none d-lg-block" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasInfo" aria-controls="offcanvasInfo" aria-label="Open canvas menu">
+                            <i class="ag ag-menu-alt-05"></i>
+                        </button>
                     </div>
-                    <button class="canvas-icon-button" type="button" data-bs-toggle="offcanvas"
-                        data-bs-target="#offcanvasInfo" aria-controls="offcanvasInfo" aria-label="Open canvas menu">
-                        <i class="ag ag-menu-alt-05"></i>
-                    </button>
-                </div>
-            </nav>
+                </nav>
+            </header>
+
+
+            <main class="app-main-content">
+                <!-- main content here -->
+            </main>
+
+            <footer class="app-footer">
+                <!-- footer here -->
+            </footer>
         </div>
     </div>
 
     <!-- Offcanvas Info Details -->
-    <div class="offcanvas offcanvas-end offcanvas-info" tabindex="-1" id="offcanvasInfo"
+    <div class="offcanvas offcanvas-end offcanvas-info" tabindex="-1" id="offcanvasInfo" role="dialog"
         aria-labelledby="offcanvasInfoLabel">
         <div class="offcanvas-header">
             <a href="home-1.html" class="template-brand">
                 <div class="brand-icon">
-                    <img src="assets/img/logo/logo.png" width="40" height="40" alt="Agencity">
+                    <img src="assets/img/logo/logo.svg" width="40" height="40" alt="Agencity">
                 </div>
                 <div class="brand-text">
                     <span class="brand-name">Agencity</span>
@@ -212,33 +330,36 @@
             <h3 class="offcanvas-title">stay connected</h3>
             <ul class="social-links">
                 <li>
-                    <a href="https://facebook.com/ahmedelsewailky" target="_blank" title="Facebook"
-                        aria-label="Facebook">
+                    <a href="https://facebook.com/ahmedelsewailky" target="_blank" rel="noopener noreferrer"
+                        title="Facebook" aria-label="Facebook">
                         <i class="ag ag-facebook ag-md"></i>
                     </a>
                 </li>
 
                 <li>
-                    <a href="https://github.com/ahmedelsewailky" target="_blank" title="Github" aria-label="Github">
+                    <a href="https://github.com/ahmedelsewailky" target="_blank" rel="noopener noreferrer"
+                        title="Github" aria-label="Github">
                         <i class="ag ag-github ag-xmd"></i>
                     </a>
                 </li>
-                
+
                 <li>
-                    <a href="https://behance.com" target="_blank" title="behance" aria-label="behance">
+                    <a href="https://behance.com" target="_blank" rel="noopener noreferrer" title="behance"
+                        aria-label="behance">
                         <i class="ag ag-behance ag-xlg"></i>
                     </a>
                 </li>
-                
+
                 <li>
-                    <a href="https://pinterest.com/ahmedelsewailky" target="_blank" title="pinterest"
-                        aria-label="pinterest">
+                    <a href="https://pinterest.com/ahmedelsewailky" target="_blank" rel="noopener noreferrer"
+                        title="pinterest" aria-label="pinterest">
                         <i class="ag ag-pinterest ag-xmd"></i>
                     </a>
                 </li>
             </ul>
         </div>
     </div>
+
     <!-- Javascript files & libraries -->
     <script src="assets/libs/jquery/jquery.min.js"></script>
     <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
