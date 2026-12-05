@@ -6,3 +6,9 @@
 - Floating inside right side thin bar with [dark mode - back to top - RTL].
 - Re-Styling navbar-link within small device and larg screen.
 - Small accordion menu has no smooth effect animate.
+
+
+
+- Generate markdown for git contain: 
+    - Pages
+    - Demos and project structure
