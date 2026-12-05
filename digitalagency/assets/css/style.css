@@ -74,6 +74,11 @@
     --surface-rgb: var(--surface-dark-rgb);
 }
 
+::selection {
+    background-color: var(--accent);
+    color: var(--white);
+}
+
 body {
     background: var(--bg);
     color: var(--text);
@@ -587,13 +592,11 @@ a {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: repeating-linear-gradient(
-        to right,
-        transparent 0,
-        var(--border) 1px,
-        transparent 1px,
-        transparent 70px
-    );
+    background-image: repeating-linear-gradient(to right,
+            transparent 0,
+            var(--border) 1px,
+            transparent 1px,
+            transparent 70px);
     -webkit-mask-image: linear-gradient(to bottom, var(--border) 0%, transparent 150%);
     mask-image: linear-gradient(to bottom, var(--border) 0%, transparent 150%);
 }
@@ -872,6 +875,50 @@ a {
     .avatar-stack img {
         width: 40px;
         height: 40px;
+    }
+}
+
+/* =============================================================================    CUSTOM CURSOR ===== */
+.cursor-dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    border-radius: 50%;
+    background: var(--white);
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.2s ease, width 0.2s ease, height 0.2s ease,
+        margin 0.2s ease, background-color 0.2s ease;
+    will-change: transform;
+    mix-blend-mode: difference;
+}
+
+.cursor-dot.is-visible {
+    opacity: 1;
+    background: var(--dark);
+}
+
+.cursor-dot.is-hover {
+    width: 40px;
+    height: 40px;
+    margin: -20px 0 0 -20px;
+    background: var(--white);
+}
+
+@media (hover: none),
+(pointer: coarse) {
+    .cursor-dot {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cursor-dot {
+        transition: none;
     }
 }
 
