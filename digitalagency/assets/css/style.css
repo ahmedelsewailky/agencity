@@ -134,13 +134,15 @@ a {
 /* Contact items */
 .contact-info {
     display: flex;
-    justify-content: space-around;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
 }
 
 .contact-item {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
 }
 
 .contact-item-icon {
@@ -156,6 +158,14 @@ a {
 
 .contact-item-details {
     flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.contact-item+.contact-item {
+    padding-inline-start: 24px;
+    border-inline-start: 1px solid var(--border);
 }
 
 .item-label {
@@ -182,6 +192,26 @@ a {
 
     .item-value {
         font-size: 14px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .topbar-inner {
+        padding-block: 8px;
+    }
+
+    .template-brand .brand-tagline {
+        display: none;
+    }
+
+    /* توفير مساحة */
+    .topbar .btn {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .topbar .btn svg {
+        display: none;
     }
 }
 
@@ -253,10 +283,89 @@ a {
     border: none;
     display: grid;
     place-content: center;
-    border-left: 1px solid var(--border);
     height: 100%;
     padding: 16px 24px;
     color: var(--dark);
+    border-inline-start: 1px solid var(--border);
+    min-width: 48px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar>.container {
+        padding-block: 8px;
+    }
+
+    /* الترتيب: toggler ... canvas button، والمنيو تحتهم */
+    .navbar-toggler {
+        order: 1;
+    }
+
+    .canvas-icon-button {
+        order: 2;
+        margin-inline-start: auto;
+        padding: 10px 14px;
+        border-inline-start: 0;
+    }
+
+    .navbar-collapse {
+        order: 3;
+    }
+
+    .navbar-collapse {
+        max-height: calc(100dvh - 140px);
+        /* سكرول لو المنيو طويل */
+        overflow-y: auto;
+    }
+
+    .navbar .navbar-nav {
+        gap: 0;
+        padding-block: 8px;
+    }
+
+    .navbar .nav-link {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .navbar .nav-item:last-child .nav-link {
+        border-bottom: 0;
+    }
+
+    .navbar .dropdown-menu {
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+        padding: 0 0 8px;
+        padding-inline-start: 16px;
+    }
+
+    .navbar .dropdown-item {
+        padding: 10px 0;
+        white-space: normal;
+        background: transparent;
+    }
+
+    /* السهم يلف لما الدروب داون يتفتح بالضغط */
+    .navbar .dropdown-toggle.show::after {
+        transform: rotate(180deg);
+    }
+
+    /* full-width dropdown ملهوش لازمة على الموبايل */
+    .navbar .dropdown .dropdown-menu-full {
+        inset-inline: 0;
+    }
+}
+
+/* الشاشات المتوسطة: قلل الـ gap عشان البنود متتزنقش */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .navbar .navbar-nav {
+        gap: 4px;
+    }
+
+    .navbar .nav-link {
+        font-size: 13px;
+        letter-spacing: 0.3px;
+    }
 }
 
 /* =============================================================================    BS: DROPDOWN MENU ===== */
@@ -352,12 +461,10 @@ a {
 .offcanvas-title-label::before {
     content: '';
     display: inline-block;
-    vertical-align: 2px;
-    width: 6px;
-    height: 6px;
-    border-radius: 10px;
-    background-color: var(--border);
-    margin-inline-end: 6px;
+    vertical-align: middle;
+    margin-inline-end: 0px;
+    border: 5px solid transparent;
+    border-left-color: var(--dark);
 }
 
 .offcanvas-title {
