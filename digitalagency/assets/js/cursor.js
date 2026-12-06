@@ -25,7 +25,7 @@
   document.addEventListener("mouseover", (e) => {
     dot.classList.toggle(
       "is-hover",
-      !!e.target.closest('button, [role="button"], p'),
+      !!e.target.closest('p'),
     );
   });
 
