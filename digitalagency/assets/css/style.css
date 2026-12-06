@@ -110,7 +110,7 @@ a {
 .topbar {
     padding: 8px 0;
     border-bottom: 1px solid var(--border);
-    background-color: var(--light);
+    background-color: var(--surface);
 }
 
 /* Template brand */
@@ -539,7 +539,7 @@ a {
     --bs-btn-hover-color: var(--dark);
     --bs-btn-hover-border-color: var(--accent);
     --bs-btn-active-color: var(--accent);
-    --bs-btn-active-bg: var(--light);
+    --bs-btn-active-bg: var(--surface);
     --bs-btn-active-border-color: var(--accent);
     --bs-btn-disabled-color: rgb(var(--accent-rgb) / 50%);
     --bs-btn-disabled-bg: rgb(var(--accent-rgb) / 10%);
@@ -942,7 +942,7 @@ a {
 }
 
 .bg-card-gray {
-    background-color: var(--light);
+    background-color: var(--surface);
 }
 
 .bg-card-white {
@@ -1151,7 +1151,7 @@ a {
     border: 1px solid #d7d5cb;
     border-right: none;
     border-radius: 6px 0 0 6px;
-    background-color: var(--light);
+    background-color: var(--surface);
     color: var(--dark);
     display: flex;
     align-items: center;
@@ -1277,7 +1277,7 @@ body.dark-theme .setting-action-btn:hover {
     position: fixed;
     inset: 0;
     z-index: 999;
-    color: var(--light);
+    color: var(--surface);
     pointer-events: all;
     transition: visibility 0s linear 1.4s;
 }

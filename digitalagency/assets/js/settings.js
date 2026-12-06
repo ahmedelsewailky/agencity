@@ -1,7 +1,7 @@
 /**
  * @file Floating settings dock controller for theme switching, smooth scroll-to-top,
  * and dynamic LTR/RTL layout direction (including Bootstrap RTL stylesheet switching).
- * @version 1.1.0
+ * @version 1.2.0
  */
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -20,14 +20,16 @@ document.addEventListener("DOMContentLoaded", function () {
     const RTL_BOOTSTRAP_URL = "assets/libs/bootstrap/css/bootstrap.rtl.min.css";
 
     /**
-     * Applies light or dark theme state, updates theme icons, and persists selection in localStorage.
+     * Applies light or dark theme via `data-theme` on `<html>`, updates theme icons,
+     * and persists selection in localStorage.
      *
-     * @version 1.0.0
+     * @version 1.2.0
      * @param {boolean} isDark - True to enable dark theme, false for light theme.
      * @returns {void}
      */
     function applyTheme(isDark) {
-        document.body.classList.toggle("dark-theme", isDark);
+        const theme = isDark ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", theme);
 
         if (iconMoon) {
             iconMoon.classList.toggle("d-none", isDark);
@@ -37,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
             iconSun.classList.toggle("d-none", !isDark);
         }
 
-        localStorage.setItem("siteTheme", isDark ? "dark" : "light");
+        localStorage.setItem("siteTheme", theme);
     }
 
     /**
@@ -107,7 +109,7 @@ document.addEventListener("DOMContentLoaded", function () {
     /**
      * Initializes event listeners and restores saved theme and direction preferences on load.
      *
-     * @version 1.1.0
+     * @version 1.2.0
      * @returns {void}
      */
     function initFloatingSettings() {
@@ -125,13 +127,11 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         const savedTheme = localStorage.getItem("siteTheme");
-        if (savedTheme === "dark") {
-            applyTheme(true);
-        }
+        applyTheme(savedTheme === "dark");
 
         if (toggleThemeBtn) {
             toggleThemeBtn.addEventListener("click", function () {
-                const isCurrentlyDark = document.body.classList.contains("dark-theme");
+                const isCurrentlyDark = document.documentElement.getAttribute("data-theme") === "dark";
                 applyTheme(!isCurrentlyDark);
             });
         }
