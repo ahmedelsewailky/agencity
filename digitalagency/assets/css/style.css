@@ -465,6 +465,11 @@ a {
     border-left-color: var(--dark);
 }
 
+[dir=rtl] .offcanvas-title-label::before {
+    border-left-color: transparent;
+    border-right-color: var(--dark);
+}
+
 .offcanvas-title {
     font-size: 20px;
     text-transform: capitalize;
@@ -1138,10 +1143,8 @@ a {
     display: flex;
     align-items: center;
     direction: ltr;
-    /* للحفاظ على ثبات مكان الزر على اليمين حتى عند تحويل الصفحة لـ RTL */
 }
 
-/* زر الترس الرئيسي */
 .settings-trigger {
     width: 53px;
     height: 48px;
@@ -1163,7 +1166,6 @@ a {
     filter: brightness(0.95);
 }
 
-/* دوران الأيقونة المستمر */
 .cog-icon {
     width: 22px;
     height: 22px;
@@ -1175,7 +1177,6 @@ a {
     animation: spinCog 7s linear infinite;
 }
 
-/* تسريع الدوران عند الهوفر على الحاوية */
 .floating-settings:hover .cog-icon,
 .floating-settings.is-open .cog-icon {
     animation-duration: 2.2s;
@@ -1191,7 +1192,6 @@ a {
     }
 }
 
-/* الشريط المنبثق للأدوات */
 .settings-drawer {
     display: flex;
     align-items: center;
@@ -1212,7 +1212,6 @@ a {
         transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* فتح الشريط عند الهوفر أو الضغط */
 .floating-settings:hover .settings-drawer,
 .floating-settings.is-open .settings-drawer {
     max-width: 260px;
@@ -1221,7 +1220,6 @@ a {
     pointer-events: auto;
 }
 
-/* أزرار الإجراءات داخل الشريط */
 .setting-action-btn {
     border: 1px solid transparent;
     background-color: var(--light, #f4f4f4);
@@ -1254,7 +1252,6 @@ a {
     flex-shrink: 0;
 }
 
-/* مثال بسيط لوضع الداكن (يمكنك ربطه بمتغيراتك الخاصة) */
 body.dark-theme {
     background-color: #141414;
     color: #f1f1f1;
@@ -1271,7 +1268,7 @@ body.dark-theme .setting-action-btn {
 }
 
 body.dark-theme .setting-action-btn:hover {
-    background-color: var(--primary, #0d6efd);
+    background-color: var(--accent, #0d6efd);
     color: #ffffff;
 }
 
