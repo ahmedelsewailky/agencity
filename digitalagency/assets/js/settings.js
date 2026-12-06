@@ -8,7 +8,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const iconMoon = toggleThemeBtn.querySelector(".icon-moon");
     const iconSun = toggleThemeBtn.querySelector(".icon-sun");
 
-    // فتح / إغلاق الشريط بالضغط (مفيد للموبايل واللمس)
     settingsTrigger.addEventListener("click", function (e) {
         e.stopPropagation();
         floatingSettings.classList.toggle("is-open");
@@ -20,7 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
-    // 1. استعادة وحفظ الثيم (Dark / Light)
     function applyTheme(isDark) {
         document.body.classList.toggle("dark-theme", isDark);
         iconMoon.classList.toggle("d-none", isDark);
@@ -38,7 +36,6 @@ document.addEventListener("DOMContentLoaded", function () {
         applyTheme(!isCurrentlyDark);
     });
 
-    // 2. العودة لأعلى الصفحة بسلاسة
     scrollTopBtn.addEventListener("click", function () {
         window.scrollTo({
             top: 0,
@@ -46,7 +43,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
-    // 3. تبديل اتجاه الصفحة للعربي (RTL / LTR)
     function applyDirection(isRtl) {
         document.documentElement.setAttribute("dir", isRtl ? "rtl" : "ltr");
         document.documentElement.setAttribute("lang", isRtl ? "ar" : "en");
