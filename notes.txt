@@ -1,12 +1,15 @@
-- Change image avatar to placeholders.
-- Change hero video thumb to placeholders with gif animate.
-- Creating scroll with progress and animate. It will be dot inside square has animate top to bottom else.
+#:[DONE]
+✔ Change image avatar to placeholders.
+✔ Change hero video thumb to placeholders with gif animate.
+✔ Creating scroll with progress and animate. It will be dot inside square has animate top to bottom else.
+✔ Floating inside right side thin bar with [dark mode - back to top - RTL].
+✔ Re-Styling navbar-link within small device and larg screen.
+
+
+#:[TASK]
 - Animate text when page load.
 - Cookies fixed box in bottom-left.
-- Floating inside right side thin bar with [dark mode - back to top - RTL].
-- Re-Styling navbar-link within small device and larg screen.
 - Small accordion menu has no smooth effect animate.
-
 
 
 - Generate markdown for git contain: 
