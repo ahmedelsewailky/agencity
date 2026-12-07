@@ -11,8 +11,21 @@ if (toggle) {
   });
 }
 
+
 const tooltipElements = document.querySelectorAll('[data-bs-toggle="tooltip"]');
 const options = { placement: "top" };
 tooltipElements.forEach((el) => {
   new bootstrap.Tooltip(el, options);
+});
+
+
+const servicesSwiper = new Swiper('.services-grid-wrapper', {
+  slidesPerView: 1.15,       
+  spaceBetween: 18,
+  grabCursor: true,
+  speed: 600,
+  breakpoints: {
+    768:  { slidesPerView: 2.2, spaceBetween: 20 },
+    1200: { slidesPerView: 2.5, spaceBetween: 18 },  
+  },
 });

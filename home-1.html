@@ -18,6 +18,7 @@
 
     <!-- Css files & libraries -->
     <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css" id="bootstrapCss">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/fonts/font-faces.css">
     <link rel="stylesheet" href="assets/css/icons.css">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -572,7 +573,7 @@
                                         sed blandit ested elit fusce inceptos litora eget mauris justo penatibus.
                                     </p>
 
-                                    <div class="row g-3 mb-4">
+                                    <div class="row g-3 mb-5">
                                         <div class="col-12 col-sm-6">
                                             <div class="feature-card">
                                                 <div class="feature-icon" aria-hidden="true">
@@ -688,7 +689,7 @@
 
                 <section class="section services-section">
                     <div class="container">
-                        <div class="row align-items-end gy-4">
+                        <div class="section-head row align-items-end gy-4">
                             <div class="col-lg-8">
                                 <div class="section-subtitle">
                                     <span class="section-subtitle-icon" aria-hidden="true">
@@ -702,7 +703,7 @@
                                 </div>
 
                                 <h2 class="section-title">
-                                    <strong>Boost Your Brand</strong> <span> With Our Expertise</span>
+                                    <strong>Boost Your Brand</strong> <span> With <br> Our Expertise</span>
                                 </h2>
                             </div>
 
@@ -722,91 +723,98 @@
                             </div>
                         </div>
 
-                        <div class="services-grid-wrapper">
-                            <div class="services-asymmetric-row">
-                                <article class="service-card">
-                                    <div class="service-icon-wrap" aria-hidden="true">
-                                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-                                            <polygon points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"></polygon>
-                                            <line x1="12" y1="12" x2="20" y2="7.5"></line>
-                                            <line x1="12" y1="12" x2="12" y2="21"></line>
-                                            <line x1="12" y1="12" x2="4" y2="7.5"></line>
-                                            <circle cx="12" cy="12" r="1.5" fill="currentColor"></circle>
-                                        </svg>
-                                    </div>
-
-                                    <div class="service-card-body">
-                                        <h3 class="service-title">Web Design &amp; Development</h3>
-                                        <p class="service-desc">
-                                            There are many variations of passages of Lorem Ipsum available, but the
-                                            majority have suffered alteration in some form, by injected humour
-                                        </p>
-                                        <div class="service-footer">
-                                            <a href="#web-design" class="learn-more-link">
-                                                <span class="learn-more-circle">
-                                                    <i class="ag ag-arrow-right"></i>
-                                                </span>
-                                                <span>LEARN MORE</span>
-                                            </a>
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <div class="section-content services-grid-wrapper swiper">
+                                    <div class="swiper-wrapper services-asymmetric-row">
+                                        <div class="swiper-slide service-card">
+                                            <div class="service-icon-wrap" aria-hidden="true">
+                                                <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                                                    <polygon points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5 12 3"></polygon>
+                                                    <line x1="12" y1="12" x2="20" y2="7.5"></line>
+                                                    <line x1="12" y1="12" x2="12" y2="21"></line>
+                                                    <line x1="12" y1="12" x2="4" y2="7.5"></line>
+                                                    <circle cx="12" cy="12" r="1.5" fill="currentColor"></circle>
+                                                </svg>
+                                            </div>
+        
+                                            <div class="service-card-body">
+                                                <h3 class="service-title">Web Design &amp; Development</h3>
+                                                <p class="service-desc">
+                                                    There are many variations of passages of Lorem Ipsum available, but the
+                                                    majority have suffered alteration in some form, by injected humour
+                                                </p>
+                                                <div class="service-footer">
+                                                    <a href="#web-design" class="learn-more-link">
+                                                        <span class="learn-more-circle">
+                                                            <i class="ag ag-arrow-right"></i>
+                                                        </span>
+                                                        <span>LEARN MORE</span>
+                                                    </a>
+                                                </div>
+                                            </div>
                                         </div>
-                                    </div>
-                                </article>
-
-                                <article class="service-card">
-                                    <div class="service-icon-wrap" aria-hidden="true">
-                                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-                                            <rect x="5" y="4" width="6" height="6" rx="1"></rect>
-                                            <rect x="13" y="4" width="6" height="6" rx="1"></rect>
-                                            <rect x="5" y="12" width="6" height="8" rx="1"></rect>
-                                            <circle cx="16" cy="15" r="3"></circle>
-                                        </svg>
-                                    </div>
-
-                                    <div class="service-card-body">
-                                        <h3 class="service-title">Branding &amp; Identity</h3>
-                                        <p class="service-desc">
-                                            Building memorable brand identities that communicate your values and make a
-                                            lasting impression.
-                                        </p>
-                                        <div class="service-footer">
-                                            <a href="#branding" class="learn-more-link">
-                                                <span class="learn-more-circle">
-                                                    <i class="ag ag-arrow-right"></i>
-                                                </span>
-                                                <span>LEARN MORE</span>
-                                            </a>
+        
+                                        <div class="swiper-slide service-card">
+                                            <div class="service-icon-wrap" aria-hidden="true">
+                                                <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="5" y="4" width="6" height="6" rx="1"></rect>
+                                                    <rect x="13" y="4" width="6" height="6" rx="1"></rect>
+                                                    <rect x="5" y="12" width="6" height="8" rx="1"></rect>
+                                                    <circle cx="16" cy="15" r="3"></circle>
+                                                </svg>
+                                            </div>
+        
+                                            <div class="service-card-body">
+                                                <h3 class="service-title">Branding &amp; Identity</h3>
+                                                <p class="service-desc">
+                                                    Building memorable brand identities that communicate your values and make a
+                                                    lasting impression.
+                                                </p>
+                                                <div class="service-footer">
+                                                    <a href="#branding" class="learn-more-link">
+                                                        <span class="learn-more-circle">
+                                                            <i class="ag ag-arrow-right"></i>
+                                                        </span>
+                                                        <span>LEARN MORE</span>
+                                                    </a>
+                                                </div>
+                                            </div>
                                         </div>
-                                    </div>
-                                </article>
-
-                                <article class="service-card service-card--peek">
-                                    <div class="service-icon-wrap" aria-hidden="true">
-                                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="M12 3L21 7.5L12 12L3 7.5L12 3Z"></path>
-                                            <path d="M21 7.5V16.5L12 21V12"></path>
-                                            <path d="M3 7.5V16.5L12 21"></path>
-                                            <path d="M16.5 9.75V14.25"></path>
-                                        </svg>
-                                    </div>
-
-                                    <div class="service-card-body">
-                                        <h3 class="service-title">Graphic Design</h3>
-                                        <p class="service-desc">
-                                            Designing compelling visuals that capture attention and bring your brand
-                                            story to life.
-                                        </p>
-                                        <div class="service-footer">
-                                            <a href="#graphic-design" class="learn-more-link">
-                                                <span class="learn-more-circle">
-                                                    <i class="ag ag-arrow-right"></i>
-                                                </span>
-                                                <span>LEARN MORE</span>
-                                            </a>
+        
+                                        <div class="swiper-slide service-card">
+                                            <div class="service-icon-wrap" aria-hidden="true">
+                                                <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                                                    <path d="M12 3L21 7.5L12 12L3 7.5L12 3Z"></path>
+                                                    <path d="M21 7.5V16.5L12 21V12"></path>
+                                                    <path d="M3 7.5V16.5L12 21"></path>
+                                                    <path d="M16.5 9.75V14.25"></path>
+                                                </svg>
+                                            </div>
+        
+                                            <div class="service-card-body">
+                                                <h3 class="service-title">Graphic Design</h3>
+                                                <p class="service-desc">
+                                                    Designing compelling visuals that capture attention and bring your brand
+                                                    story to life.
+                                                </p>
+                                                <div class="service-footer">
+                                                    <a href="#graphic-design" class="learn-more-link">
+                                                        <span class="learn-more-circle">
+                                                            <i class="ag ag-arrow-right"></i>
+                                                        </span>
+                                                        <span>LEARN MORE</span>
+                                                    </a>
+                                                </div>
+                                            </div>
                                         </div>
+        
                                     </div>
-                                </article>
+                                </div>
+                            </div>
 
-                                <aside class="cta-image-card">
+                            <div class="col-lg-4">
+                                <aside class="swiper-slide cta-image-card">
                                     <div class="cta-card-content">
                                         <h3 class="cta-card-title">Need Any Help?<br>We're Here To Help You!</h3>
                                         <p class="cta-card-desc">
@@ -820,6 +828,7 @@
                                 </aside>
                             </div>
                         </div>
+
                     </div>
                 </section>
 
@@ -2143,6 +2152,7 @@
     <!-- Javascript files & libraries -->
     <script src="assets/libs/jquery/jquery.min.js"></script>
     <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
     <script src="assets/js/preloader.js"></script>
     <script src="assets/js/cursor.js"></script>
     <script src="assets/js/progress-scroll.js"></script>
