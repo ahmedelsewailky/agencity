@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F4F3EF">
+    <meta name="description"
+        content="Agencity — A versatile creative agency HTML template. Explore all demos and discover the tools behind it.">
+    <title>Agencity — Creative Agency HTML Template</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            /* ----- Colors (HEX) ----- */
+            --dark: #252522;
+            --light: #F4F3EF;
+            --accent: #E87550;
+            --white: #FFFFFF;
+
+            /* ----- Colors (RGB channels) ----- */
+            --dark-rgb: 37 37 34;
+            --light-rgb: 244 243 239;
+            --accent-rgb: 232 117 80;
+
+            /* ----- Borders ----- */
+            --border-light: #DBDAD6;
+            --border-light-rgb: 219 218 214;
+            --border-dark: #40403d;
+            --border-dark-rgb: 68 68 65;
+
+            /* ----- Surface ----- */
+            --surface-light: var(--light);
+            --surface-light-rgb: var(--light-rgb);
+            --surface-dark: #2F2F2B;
+            --surface-dark-rgb: 47 47 43;
+
+            /* ----- Muted ----- */
+            --muted-light: #6B6A64;
+            --muted-light-rgb: 107 106 100;
+            --muted-dark: #A3A29B;
+            --muted-dark-rgb: 163 162 155;
+
+            /* ----- Fonts ----- */
+            --font-body: "Onest", sans-serif;
+            --font-heading: "Space Grotesk", sans-serif;
+            --font-alt: "Rajdhani", sans-serif;
+
+            /* ----- Bootstrap Variables Modifications ----- */
+            --bs-border-radius: 0;
+
+            --container: 1320px;
+            --ease: cubic-bezier(.22, .61, .36, 1);
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--light);
+            color: var(--dark);
+            font-family: var(--font-body);
+            font-size: 14px;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            width: min(var(--container), calc(100% - 80px));
+            margin-inline: auto;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted-light);
+            font: 700 11px var(--font-alt);
+            text-transform: uppercase;
+            letter-spacing: .16em;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 24px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        .section-heading {
+            font: 500 clamp(38px, 5.5vw, 70px)/.98 var(--font-heading);
+            letter-spacing: -.075em;
+            margin: 18px 0 0;
+        }
+
+        .section-heading .accent {
+            color: var(--accent);
+        }
+
+        .section-intro {
+            color: var(--muted-light);
+            line-height: 1.9;
+            max-width: 450px;
+        }
+
+        .button {
+            min-height: 52px;
+            padding: 0 22px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 22px;
+            border: 1px solid var(--dark);
+            background: var(--dark);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 600;
+            transition: background .3s, color .3s, border-color .3s, transform .3s;
+        }
+
+        .button:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .button.button-light {
+            background: transparent;
+            color: var(--dark);
+        }
+
+        .button.button-light:hover {
+            background: var(--dark);
+            color: var(--white);
+            border-color: var(--dark);
+        }
+
+        .button i {
+            font-size: 15px;
+        }
+
+        /* Header */
+        .site-header {
+            height: 84px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgb(var(--light-rgb) / 92%);
+            border-bottom: 1px solid var(--border-light);
+            backdrop-filter: blur(18px);
+        }
+
+        .header-inner {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            font: 700 21px var(--font-heading);
+            letter-spacing: -.07em;
+        }
+
+        .logo-symbol {
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            background: var(--accent);
+            color: var(--white);
+            font: 700 19px var(--font-heading);
+        }
+
+        .logo small {
+            display: block;
+            font: 600 8px var(--font-alt);
+            letter-spacing: .2em;
+            color: var(--muted-light);
+            margin-top: -3px;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 34px;
+        }
+
+        .main-nav a {
+            color: var(--muted-light);
+            font-size: 12px;
+            transition: color .2s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: var(--dark);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .header-buy {
+            font-size: 11px;
+            font-weight: 700;
+            border-bottom: 1px solid var(--accent);
+            padding: 8px 0;
+        }
+
+        .menu-toggle {
+            display: none;
+            width: 42px;
+            height: 42px;
+            border: 1px solid var(--border-light);
+            background: transparent;
+            color: var(--dark);
+            font-size: 19px;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 78px 0 0;
+        }
+
+        .hero-topline {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .hero-version {
+            color: var(--muted-light);
+            font: 600 11px var(--font-alt);
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        .hero-title {
+            max-width: 1120px;
+            margin: 0;
+            font: 500 clamp(66px, 10.5vw, 145px)/.82 var(--font-heading);
+            letter-spacing: -.095em;
+        }
+
+        .hero-title .outline {
+            color: transparent;
+            -webkit-text-stroke: 1.5px var(--dark);
+        }
+
+        .hero-title .accent-word {
+            color: var(--accent);
+        }
+
+        .hero-description-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+            padding: 34px 0 43px;
+        }
+
+        .hero-description {
+            max-width: 470px;
+            margin: 0;
+            color: var(--muted-light);
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .hero-description strong {
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        .hero-side-note {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--muted-light);
+            font: 600 10px var(--font-alt);
+            letter-spacing: .1em;
+            text-transform: uppercase;
+        }
+
+        .hero-side-note i {
+            color: var(--accent);
+            font-size: 22px;
+        }
+
+        .hero-visual {
+            position: relative;
+            overflow: hidden;
+            background: #dedbd3;
+            min-height: 340px;
+        }
+
+        .hero-visual img {
+            width: 100%;
+            height: clamp(340px, 48vw, 610px);
+            object-fit: cover;
+            object-position: center 44%;
+        }
+
+        .hero-visual::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, rgb(37 37 34 / 18%), transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-stamp {
+            position: absolute;
+            z-index: 2;
+            right: 34px;
+            bottom: 32px;
+            width: 112px;
+            height: 112px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            text-align: center;
+            transform: rotate(-12deg);
+            font: 700 12px/1.35 var(--font-alt);
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        .hero-stamp i {
+            display: block;
+            font-size: 20px;
+        }
+
+        /* Intro strip */
+        .intro-strip {
+            padding: 26px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .intro-strip-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .intro-strip p {
+            margin: 0;
+            color: var(--muted-light);
+            font-size: 11px;
+        }
+
+        .intro-strip p strong {
+            color: var(--dark);
+        }
+
+        .strip-items {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .strip-items span {
+            color: var(--muted-light);
+            font: 600 11px var(--font-alt);
+            text-transform: uppercase;
+            letter-spacing: .1em;
+        }
+
+        .strip-items i {
+            color: var(--accent);
+            margin-right: 7px;
+        }
+
+        /* Demos */
+        .demos-section {
+            padding: 125px 0 130px;
+        }
+
+        .section-top {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 48px;
+        }
+
+        .section-top-copy {
+            max-width: 650px;
+        }
+
+        .section-top .section-intro {
+            margin: 18px 0 0;
+        }
+
+        .demo-count {
+            text-align: right;
+            color: var(--muted-light);
+            font: 600 11px var(--font-alt);
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .demo-count strong {
+            display: block;
+            color: var(--accent);
+            font: 500 48px/.9 var(--font-heading);
+            letter-spacing: -.08em;
+            margin-bottom: 8px;
+        }
+
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 58px 26px;
+        }
+
+        .demo-card {
+            min-width: 0;
+        }
+
+        .demo-preview {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            background: #e1dfd8;
+            aspect-ratio: 1.48;
+            isolation: isolate;
+        }
+
+        .demo-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .8s var(--ease);
+        }
+
+        .demo-card:hover .demo-preview img {
+            transform: scale(1.045);
+        }
+
+        .demo-preview::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgb(37 37 34 / 28%);
+            opacity: 0;
+            transition: opacity .4s;
+        }
+
+        .demo-card:hover .demo-preview::after {
+            opacity: 1;
+        }
+
+        .demo-index {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            z-index: 2;
+            width: 36px;
+            height: 36px;
+            display: grid;
+            place-items: center;
+            background: var(--light);
+            color: var(--dark);
+            font: 700 11px var(--font-alt);
+        }
+
+        .demo-open {
+            position: absolute;
+            z-index: 3;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -35%);
+            background: var(--accent);
+            color: var(--white);
+            padding: 16px 21px;
+            font-size: 11px;
+            font-weight: 700;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity .35s, transform .35s;
+        }
+
+        .demo-card:hover .demo-open {
+            opacity: 1;
+            transform: translate(-50%, -50%);
+        }
+
+        .demo-info {
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            gap: 20px;
+            padding-top: 19px;
+        }
+
+        .demo-name {
+            margin: 0;
+            font: 500 clamp(23px, 2.5vw, 31px)/1.1 var(--font-heading);
+            letter-spacing: -.06em;
+        }
+
+        .demo-type {
+            margin-top: 7px;
+            color: var(--muted-light);
+            font-size: 11px;
+        }
+
+        .demo-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            color: var(--dark);
+            font-size: 11px;
+            font-weight: 700;
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 6px;
+            transition: color .2s;
+        }
+
+        .demo-link:hover {
+            color: var(--accent);
+        }
+
+        .demo-link i {
+            color: var(--accent);
+        }
+
+        .demo-arrow {
+            width: 38px;
+            height: 38px;
+            flex: 0 0 38px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border-light);
+            transition: .3s;
+        }
+
+        .demo-card:hover .demo-arrow {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: var(--white);
+            transform: rotate(45deg);
+        }
+
+        /* Features */
+        .features-section {
+            background: var(--dark);
+            color: var(--light);
+            padding: 118px 0 125px;
+        }
+
+        .features-section .eyebrow {
+            color: var(--muted-dark);
+        }
+
+        .features-section .section-heading {
+            max-width: 750px;
+        }
+
+        .features-section .section-intro {
+            color: var(--muted-dark);
+        }
+
+        .features-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 35px;
+            margin-bottom: 65px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid var(--border-dark);
+            border-left: 1px solid var(--border-dark);
+        }
+
+        .feature-item {
+            min-height: 225px;
+            padding: 28px 24px;
+            border-right: 1px solid var(--border-dark);
+            border-bottom: 1px solid var(--border-dark);
+            transition: background .3s;
+        }
+
+        .feature-item:hover {
+            background: var(--surface-dark);
+        }
+
+        .feature-icon {
+            color: var(--accent);
+            font-size: 25px;
+            margin-bottom: 35px;
+        }
+
+        .feature-item h3 {
+            margin: 0 0 10px;
+            font: 500 19px var(--font-heading);
+            letter-spacing: -.04em;
+        }
+
+        .feature-item p {
+            margin: 0;
+            color: var(--muted-dark);
+            font-size: 11px;
+            line-height: 1.8;
+        }
+
+        /* Tools */
+        .tools-section {
+            padding: 125px 0 130px;
+        }
+
+        .tools-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: 90px;
+            align-items: start;
+        }
+
+        .tools-copy {
+            position: sticky;
+            top: 125px;
+        }
+
+        .tools-copy .section-intro {
+            margin: 20px 0 28px;
+        }
+
+        .tools-note {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted-light);
+            font-size: 11px;
+        }
+
+        .tools-note i {
+            color: var(--accent);
+            font-size: 16px;
+        }
+
+        .tools-list {
+            border-top: 1px solid var(--border-light);
+        }
+
+        .tool-row {
+            min-height: 92px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            border-bottom: 1px solid var(--border-light);
+            transition: padding .3s;
+        }
+
+        .tool-row:hover {
+            padding-inline: 10px;
+        }
+
+        .tool-left {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+        }
+
+        .tool-icon {
+            width: 46px;
+            height: 46px;
+            flex: 0 0 46px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border-light);
+            background: rgb(var(--white) / 35%);
+            color: var(--dark);
+            font: 700 15px var(--font-heading);
+        }
+
+        .tool-icon.accent-icon {
+            color: var(--accent);
+        }
+
+        .tool-name {
+            font: 600 15px var(--font-heading);
+            letter-spacing: -.03em;
+        }
+
+        .tool-description {
+            color: var(--muted-light);
+            font-size: 10px;
+            margin-top: 4px;
+        }
+
+        .tool-kind {
+            color: var(--muted-light);
+            font: 600 10px var(--font-alt);
+            text-transform: uppercase;
+            letter-spacing: .12em;
+        }
+
+        /* CTA */
+        .cta-section {
+            padding: 0 0 100px;
+        }
+
+        .cta-panel {
+            background: var(--accent);
+            color: var(--white);
+            padding: 68px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .cta-panel .eyebrow {
+            color: rgb(255 255 255 / 75%);
+        }
+
+        .cta-panel .eyebrow::before {
+            background: var(--white);
+        }
+
+        .cta-panel h2 {
+            max-width: 700px;
+            margin: 16px 0 0;
+            font: 500 clamp(36px, 5vw, 65px)/.98 var(--font-heading);
+            letter-spacing: -.075em;
+        }
+
+        .cta-panel .button {
+            background: var(--white);
+            border-color: var(--white);
+            color: var(--dark);
+            white-space: nowrap;
+        }
+
+        .cta-panel .button:hover {
+            background: var(--dark);
+            border-color: var(--dark);
+            color: var(--white);
+        }
+
+        /* Footer */
+        .site-footer {
+            background: var(--dark);
+            color: var(--light);
+            padding: 55px 0 24px;
+        }
+
+        .footer-main {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            padding-bottom: 55px;
+        }
+
+        .footer-brand .logo {
+            color: var(--white);
+        }
+
+        .footer-brand p {
+            max-width: 280px;
+            color: var(--muted-dark);
+            font-size: 11px;
+            line-height: 1.9;
+            margin: 18px 0 0;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 75px;
+        }
+
+        .footer-col h4 {
+            margin: 0 0 17px;
+            color: var(--muted-dark);
+            font: 700 10px var(--font-alt);
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+
+        .footer-col a {
+            display: block;
+            margin: 10px 0;
+            color: var(--light);
+            font-size: 11px;
+            transition: color .2s;
+        }
+
+        .footer-col a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            padding-top: 20px;
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            color: var(--muted-dark);
+            font-size: 10px;
+        }
+
+        .footer-bottom strong {
+            color: var(--white);
+            font-weight: 500;
+        }
+
+        .back-top {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 50;
+            width: 44px;
+            height: 44px;
+            border: 0;
+            background: var(--accent);
+            color: var(--white);
+            font-size: 18px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(12px);
+            transition: .3s;
+        }
+
+        .back-top.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity .8s var(--ease), transform .8s var(--ease);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 991px) {
+            .container {
+                width: min(var(--container), calc(100% - 48px));
+            }
+
+            .main-nav {
+                gap: 20px;
+            }
+
+            .hero-title {
+                font-size: clamp(65px, 11vw, 105px);
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .tools-layout {
+                gap: 45px;
+            }
+
+            .footer-links {
+                gap: 35px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .container {
+                width: calc(100% - 36px);
+            }
+
+            .site-header {
+                height: 72px;
+            }
+
+            .menu-toggle {
+                display: grid;
+                place-items: center;
+            }
+
+            .header-buy {
+                display: none;
+            }
+
+            .main-nav {
+                display: none;
+                position: fixed;
+                top: 72px;
+                left: 0;
+                right: 0;
+                padding: 26px 22px 30px;
+                background: var(--light);
+                border-bottom: 1px solid var(--border-light);
+                flex-direction: column;
+                align-items: start;
+                gap: 22px;
+            }
+
+            .main-nav.open {
+                display: flex;
+            }
+
+            .main-nav a {
+                font-size: 14px;
+            }
+
+            .hero {
+                padding-top: 58px;
+            }
+
+            .hero-topline {
+                align-items: start;
+                gap: 15px;
+            }
+
+            .hero-title {
+                font-size: clamp(58px, 15vw, 88px);
+            }
+
+            .hero-description-row {
+                align-items: start;
+                flex-direction: column;
+                padding: 27px 0 30px;
+            }
+
+            .hero-side-note {
+                display: none;
+            }
+
+            .hero-visual img {
+                height: 390px;
+            }
+
+            .hero-stamp {
+                width: 82px;
+                height: 82px;
+                right: 15px;
+                bottom: 15px;
+                font-size: 9px;
+            }
+
+            .intro-strip-inner {
+                align-items: start;
+                flex-direction: column;
+            }
+
+            .strip-items {
+                flex-wrap: wrap;
+                gap: 12px 22px;
+            }
+
+            .demos-section,
+            .tools-section {
+                padding: 82px 0;
+            }
+
+            .section-top,
+            .features-head {
+                align-items: start;
+                flex-direction: column;
+                margin-bottom: 35px;
+            }
+
+            .demo-count {
+                text-align: left;
+            }
+
+            .demo-count strong {
+                display: inline;
+                font-size: 30px;
+                margin-right: 7px;
+            }
+
+            .demo-grid {
+                grid-template-columns: 1fr;
+                gap: 38px;
+            }
+
+            .demo-preview {
+                aspect-ratio: 1.32;
+            }
+
+            .features-section {
+                padding: 82px 0;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .feature-item {
+                min-height: 190px;
+                padding: 20px 16px;
+            }
+
+            .feature-icon {
+                margin-bottom: 24px;
+            }
+
+            .tools-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .tools-copy {
+                position: static;
+            }
+
+            .tool-row {
+                min-height: 82px;
+            }
+
+            .tool-kind {
+                display: none;
+            }
+
+            .cta-section {
+                padding-bottom: 65px;
+            }
+
+            .cta-panel {
+                align-items: start;
+                flex-direction: column;
+                padding: 42px 25px;
+            }
+
+            .footer-main {
+                flex-direction: column;
+                padding-bottom: 35px;
+            }
+
+            .footer-links {
+                justify-content: space-between;
+                gap: 20px;
+            }
+
+            .footer-bottom {
+                align-items: start;
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .hero-title {
+                font-size: 55px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-item {
+                min-height: 160px;
+            }
+
+            .footer-links {
+                gap: 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Agencity home">
+                <span class="logo-symbol">A.</span>
+                <span>AGENCITY<small>CREATIVE AGENCY TEMPLATE</small></span>
+            </a>
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <a class="active" href="#home">Home</a>
+                <a href="#demos">Demos</a>
+                <a href="#features">Features</a>
+                <a href="#tools">Tools & Plugins</a>
+            </nav>
+            <div class="header-actions">
+                <!-- Replace with your ThemeForest item URL -->
+                <a class="header-buy" href="https://themeforest.net/" target="_blank" rel="noopener">Purchase Template
+                    <i class="bi bi-arrow-up-right"></i></a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"><i
+                        class="bi bi-list"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-topline">
+                    <span class="eyebrow">A versatile HTML template</span>
+                    <span class="hero-version">Version 1.0 / 2026</span>
+                </div>
+                <h1 class="hero-title">Make your<br><span class="outline">agency</span> <span class="accent-word">stand
+                        out.</span></h1>
+                <div class="hero-description-row">
+                    <p class="hero-description">Meet <strong>Agencity</strong> — a carefully crafted HTML template made
+                        for creative agencies, digital studios, marketing teams, and ambitious brands. Choose a demo,
+                        make it yours, and bring your next big idea to life.</p>
+                    <a href="#demos" class="hero-side-note"><i class="bi bi-arrow-down-right-circle"></i><span>Discover
+                            all demos</span></a>
+                </div>
+                <div class="hero-visual">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=90"
+                        alt="Modern creative studio workspace">
+                    <div class="hero-stamp">Designed<br>to make<br>an impact <i class="bi bi-arrow-down-right"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="intro-strip">
+            <div class="container intro-strip-inner">
+                <p><strong>One template. Multiple possibilities.</strong> Find the perfect starting point for your
+                    business.</p>
+                <div class="strip-items">
+                    <span><i class="bi bi-check2"></i> Responsive</span>
+                    <span><i class="bi bi-check2"></i> Easy to customize</span>
+                    <span><i class="bi bi-check2"></i> Clean code</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="demos-section" id="demos">
+            <div class="container">
+                <div class="section-top reveal">
+                    <div class="section-top-copy">
+                        <span class="eyebrow">Find your direction</span>
+                        <h2 class="section-heading">Explore the <span class="accent">demos.</span></h2>
+                        <p class="section-intro">Different styles. Different stories. One flexible foundation. Browse
+                            the Agencity demos and preview the layout that fits your vision.</p>
+                    </div>
+                    <div class="demo-count"><strong>04</strong> unique homepage demos</div>
+                </div>
+
+                <div class="demo-grid">
+                    <!-- DEMO CARD: Update preview image and href with your real live demo URL. -->
+                    <article class="demo-card reveal">
+                        <a class="demo-preview" href="home-1.html" target="_blank" rel="noopener"
+                            aria-label="Preview Digital Agency demo">
+                            <span class="demo-index">01</span>
+                            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1200&q=85"
+                                alt="Digital agency homepage preview">
+                            <span class="demo-open">Explore demo <i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                        <div class="demo-info">
+                            <div>
+                                <h3 class="demo-name">Digital Agency</h3>
+                                <div class="demo-type">Bold ideas. Digital experiences.</div>
+                                <a class="demo-link" href="home-1.html" target="_blank"
+                                    rel="noopener">Live preview <i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                            <span class="demo-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="demo-card reveal">
+                        <a class="demo-preview" href="marketing-agency/index.html" target="_blank" rel="noopener"
+                            aria-label="Preview Marketing Agency demo">
+                            <span class="demo-index">02</span>
+                            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=85"
+                                alt="Marketing agency homepage preview">
+                            <span class="demo-open">Explore demo <i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                        <div class="demo-info">
+                            <div>
+                                <h3 class="demo-name">Marketing Agency</h3>
+                                <div class="demo-type">Strategy that moves brands forward.</div>
+                                <a class="demo-link" href="marketing-agency/index.html" target="_blank"
+                                    rel="noopener">Live preview <i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                            <span class="demo-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="demo-card reveal">
+                        <a class="demo-preview" href="creative-studio/index.html" target="_blank" rel="noopener"
+                            aria-label="Preview Creative Studio demo">
+                            <span class="demo-index">03</span>
+                            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=85"
+                                alt="Creative studio homepage preview">
+                            <span class="demo-open">Explore demo <i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                        <div class="demo-info">
+                            <div>
+                                <h3 class="demo-name">Creative Studio</h3>
+                                <div class="demo-type">A playground for creative thinking.</div>
+                                <a class="demo-link" href="creative-studio/index.html" target="_blank"
+                                    rel="noopener">Live preview <i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                            <span class="demo-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="demo-card reveal">
+                        <a class="demo-preview" href="branding-agency/index.html" target="_blank" rel="noopener"
+                            aria-label="Preview Branding Agency demo">
+                            <span class="demo-index">04</span>
+                            <img src="https://images.unsplash.com/photo-1634942536790-2534db4b2f2d?auto=format&fit=crop&w=1200&q=85"
+                                alt="Branding agency homepage preview">
+                            <span class="demo-open">Explore demo <i class="bi bi-arrow-up-right"></i></span>
+                        </a>
+                        <div class="demo-info">
+                            <div>
+                                <h3 class="demo-name">Branding Agency</h3>
+                                <div class="demo-type">Build a brand people remember.</div>
+                                <a class="demo-link" href="branding-agency/index.html" target="_blank"
+                                    rel="noopener">Live preview <i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                            <span class="demo-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="features-head reveal">
+                    <div>
+                        <span class="eyebrow">Made for your next project</span>
+                        <h2 class="section-heading">Everything you need.<br><span class="accent">Nothing you
+                                don't.</span></h2>
+                    </div>
+                    <p class="section-intro">A thoughtful set of features that gives you a polished starting point,
+                        smooth interactions, and the flexibility to create a website that feels truly yours.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-phone"></i></div>
+                        <h3>Fully Responsive</h3>
+                        <p>Layouts designed to look sharp and feel natural on every screen size.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-layers"></i></div>
+                        <h3>Multiple Demos</h3>
+                        <p>Distinct homepage concepts for different agency styles and creative needs.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-code-slash"></i></div>
+                        <h3>Clean Code</h3>
+                        <p>Organized, readable front-end code that is easy to understand and edit.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-magic"></i></div>
+                        <h3>Smooth Animations</h3>
+                        <p>Carefully considered motion that adds personality without getting in the way.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-grid-1x2"></i></div>
+                        <h3>Reusable Components</h3>
+                        <p>Flexible sections and elements to help you build pages faster.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-google"></i></div>
+                        <h3>SEO Friendly</h3>
+                        <p>Semantic structure and a solid foundation for search visibility.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-sliders"></i></div>
+                        <h3>Easy Customization</h3>
+                        <p>Simple styling and clear structure make your own visual direction easy.</p>
+                    </div>
+                    <div class="feature-item reveal">
+                        <div class="feature-icon"><i class="bi bi-headset"></i></div>
+                        <h3>Documentation</h3>
+                        <p>Helpful guidance to get started and customize your template.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section" id="tools">
+            <div class="container tools-layout">
+                <div class="tools-copy reveal">
+                    <span class="eyebrow">Under the hood</span>
+                    <h2 class="section-heading">Powered by the <span class="accent">right tools.</span></h2>
+                    <p class="section-intro">Agencity brings together a reliable front-end toolkit and carefully
+                        selected libraries to deliver a flexible, modern browsing experience.</p>
+                    <div class="tools-note"><i class="bi bi-check-circle"></i> Modern tools. Smooth workflow. Better
+                        results.</div>
+                </div>
+                <div class="tools-list reveal">
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon">B</span>
+                            <div>
+                                <div class="tool-name">Bootstrap 5</div>
+                                <div class="tool-description">Responsive grid system & UI utilities</div>
+                            </div>
+                        </div><span class="tool-kind">Framework</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon accent-icon">JS</span>
+                            <div>
+                                <div class="tool-name">jQuery</div>
+                                <div class="tool-description">DOM interaction & lightweight scripting</div>
+                            </div>
+                        </div><span class="tool-kind">JavaScript</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon"><i class="bi bi-lightning-charge"></i></span>
+                            <div>
+                                <div class="tool-name">GSAP</div>
+                                <div class="tool-description">High-performance motion & animation</div>
+                            </div>
+                        </div><span class="tool-kind">Animation</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon"><i class="bi bi-mouse"></i></span>
+                            <div>
+                                <div class="tool-name">ScrollTrigger</div>
+                                <div class="tool-description">Scroll-based animation control</div>
+                            </div>
+                        </div><span class="tool-kind">Animation</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon"><i class="bi bi-images"></i></span>
+                            <div>
+                                <div class="tool-name">Swiper</div>
+                                <div class="tool-description">Modern touch slider & carousel</div>
+                            </div>
+                        </div><span class="tool-kind">Slider</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon"><i class="bi bi-stars"></i></span>
+                            <div>
+                                <div class="tool-name">AOS</div>
+                                <div class="tool-description">Animate elements on scroll</div>
+                            </div>
+                        </div><span class="tool-kind">Animation</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon"><i class="bi bi-type"></i></span>
+                            <div>
+                                <div class="tool-name">Google Fonts</div>
+                                <div class="tool-description">Carefully selected web typography</div>
+                            </div>
+                        </div><span class="tool-kind">Typography</span>
+                    </div>
+                    <div class="tool-row">
+                        <div class="tool-left"><span class="tool-icon"><i class="bi bi-bootstrap"></i></span>
+                            <div>
+                                <div class="tool-name">Bootstrap Icons</div>
+                                <div class="tool-description">Consistent, lightweight icon library</div>
+                            </div>
+                        </div><span class="tool-kind">Icons</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-panel reveal">
+                    <div>
+                        <span class="eyebrow">Ready to create?</span>
+                        <h2>Your next great website starts with Agencity.</h2>
+                    </div>
+                    <!-- Replace with your actual ThemeForest product URL -->
+                    <a class="button" href="https://themeforest.net/" target="_blank" rel="noopener">Get Agencity <i
+                            class="bi bi-arrow-up-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#home" class="logo"><span class="logo-symbol">A.</span><span>AGENCITY<small>CREATIVE AGENCY
+                                TEMPLATE</small></span></a>
+                    <p>A versatile HTML template for creative minds, digital agencies, and brands ready to make their
+                        mark.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Explore</h4><a href="#demos">All demos</a><a href="#features">Features</a><a
+                            href="#tools">Tools & plugins</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Template</h4><a href="https://themeforest.net/" target="_blank"
+                            rel="noopener">Purchase</a><a href="#" target="_blank" rel="noopener">Documentation</a><a
+                            href="mailto:support@elsewailky.com">Support</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> Agencity. All rights reserved.</span>
+                <span>Designed & developed by <strong>Ahmed Elsewailky</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+    <script>
+        // Mobile navigation
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('open');
+            document.body.classList.toggle('menu-open', isOpen);
+            menuToggle.innerHTML = isOpen ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>';
+            menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+        });
+
+        mainNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('open');
+                document.body.classList.remove('menu-open');
+                menuToggle.innerHTML = '<i class="bi bi-list"></i>';
+            });
+        });
+
+        // Reveal on scroll
+        const revealItems = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            revealItems.forEach(item => observer.observe(item));
+        } else {
+            revealItems.forEach(item => item.classList.add('is-visible'));
+        }
+
+        // Back to top
+        const backTop = document.getElementById('backTop');
+        window.addEventListener('scroll', () => {
+            backTop.classList.toggle('show', window.scrollY > 500);
+        }, { passive: true });
+        backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
