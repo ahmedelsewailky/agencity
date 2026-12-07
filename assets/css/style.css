@@ -104,12 +104,14 @@ a {
     text-decoration: none;
 }
 
-
+.app-header {
+    background: linear-gradient(to bottom, rgb(232 117 80 / 5%) 0%, transparent 100%);
+}
 /* =============================================================================    TOPBAR ===== */
 /* Topbar */
 .topbar {
-    padding: 8px 0;
-    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+    background-color: var(--bg);
 }
 
 /* Template brand */
@@ -145,7 +147,7 @@ a {
 .contact-info {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: end;
     gap: 24px;
 }
 
@@ -285,7 +287,7 @@ a {
     display: grid;
     place-content: center;
     height: 100%;
-    padding: 16px 24px;
+    padding: 24px 24px;
     color: var(--text);
     border-inline-start: 1px solid var(--border);
     min-width: 48px;
@@ -552,7 +554,7 @@ a {
 
 .btn-dark {
     --bs-btn-color: #fff;
-    --bs-btn-bg: var(--border);
+    --bs-btn-bg: #252522;
     --bs-btn-hover-color: #fff;
     --bs-btn-hover-bg: var(--accent);
     --bs-btn-focus-shadow-rgb: 66, 70, 73;
@@ -617,7 +619,7 @@ a {
     isolation: isolate;
 }
 
-.hero::before {
+/* .hero::before {
     content: '';
     position: absolute;
     inset: 0;
@@ -630,7 +632,7 @@ a {
             transparent 70px);
     -webkit-mask-image: linear-gradient(to bottom, var(--border) 0%, transparent 150%);
     mask-image: linear-gradient(to bottom, var(--border) 0%, transparent 150%);
-}
+} */
 
 .hero-eyebrow-wrapper {
     display: flex;
@@ -937,12 +939,12 @@ a {
 }
 
 .section-title {
-    font-family: var(--font-heading);
-    font-size: clamp(2.15rem, 3.6vw, 4.2rem);
+    font-family: var(--font-alt);
+    font-size: clamp(2.15rem, 3.3vw, 4.2rem);
     line-height: 1.08;
     color: var(--text);
-    margin-bottom: 1.4rem;
-    letter-spacing: -3px;
+    margin: 0;
+    letter-spacing: -0.025em;
 }
 
 .section-title strong {
@@ -1200,15 +1202,6 @@ a {
 /* =============================================================================    SERVICES ===== */
 .services-section {
     background-color: var(--surface);
-}
-
-.section-title {
-    font-family: var(--font-heading);
-    font-size: clamp(2.15rem, 3.3vw, 4.2rem);
-    line-height: 1.12;
-    letter-spacing: -0.025em;
-    color: var(--text);
-    margin-bottom: 14px;
 }
 
 .services-grid-wrapper {
@@ -1746,14 +1739,6 @@ a {
     border-left: 14px solid var(--accent);
 }
 
-.section-title {
-    font-family: var(--font-alt);
-    font-size: clamp(2.25rem, 4vw, 3.25rem);
-    line-height: 1.08;
-    color: var(--text);
-    margin: 0;
-}
-
 .section-title .title-light {
     font-weight: 400;
 }
@@ -2086,13 +2071,12 @@ a {
 }
 
 .avatar-stack img {
-    width: 44px;
-    height: 44px;
+    width: 60px;
+    height: 60px;
     border-radius: 50%;
     object-fit: cover;
-    border: 1.5px solid var(--light);
-    margin-left: -10px;
-    background-color: var(--surface-dark);
+    border: 3px solid white;
+    margin-inline-start: -24px;
 }
 
 .avatar-stack img:first-child {
@@ -2746,12 +2730,13 @@ a {
 .scroll-mouse {
     width: 24px;
     height: 38px;
-    border: 1.8px solid var(--muted-light);
+    border: 1.8px solid #e87550;
     border-radius: 20px;
     position: relative;
     display: flex;
     justify-content: center;
     transition: border-color 0.3s ease;
+    background-color: rgba(var(--accent-rgb) / 10%);
 }
 
 .scroll-wheel {
@@ -2778,10 +2763,10 @@ a {
 .scroll-progress-track {
     width: 1px;
     height: 75px;
-    background-color: rgb(163 161 161 / 46%);
+    background-color: var(--bs-gray-200);
     border-radius: 2px;
-    overflow: hidden;
     position: relative;
+    overflow: hidden;
 }
 
 .scroll-progress-bar {
@@ -2797,8 +2782,9 @@ a {
     font-weight: 500;
     letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: inherit;
+    color: var(--accent);
     transition: color 0.3s ease;
+    mix-blend-mode: difference;
 }
 
 /* =============================================================================    FLOATING SETTINGS ===== */
