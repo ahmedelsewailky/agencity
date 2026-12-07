@@ -958,8 +958,8 @@ a {
 
 .section-divider {
     border: 0;
-    border-top: 1px solid var(--border);
-    margin: 0 0 1.45rem 0;
+    border-top: 1px solid #303030;
+    margin: 74px 0 25px 0;
     opacity: 1;
 }
 
@@ -1111,10 +1111,10 @@ a {
 
 .section-description {
     font-size: 16px;
-    line-height: 28px;
-    color: var(--text);
+    line-height: 32px;
+    color: #9b9b9b !important;
     margin-bottom: 2.15rem;
-    /* max-width: 540px; */
+    font-weight: 300;
 }
 
 .feature-card {
@@ -1648,6 +1648,13 @@ a {
 .feature-highlight-icon {
     flex-shrink: 0;
     color: var(--text);
+}
+
+.feature-highlight-icon svg {
+    --size: 40px;
+    width: var(--size);
+    height: var(--size);
+    fill: var(--accent);
 }
 
 .why-choose-divider {
