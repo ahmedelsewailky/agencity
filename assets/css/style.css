@@ -26,7 +26,7 @@
 
 
     /* ----- Muted ----- */
-    --muted-light: #6B6A64;
+    --muted-light: #404040;
     --muted-light-rgb: 107 106 100;
     --muted-dark: #A3A29B;
     --muted-dark-rgb: 163 162 155;
@@ -1112,7 +1112,7 @@ a {
 .section-description {
     font-size: 16px;
     line-height: 32px;
-    color: #9b9b9b !important;
+    color: var(--text-muted);
     margin-bottom: 2.15rem;
     font-weight: 300;
 }
@@ -1442,11 +1442,15 @@ a {
     color: white;
 }
 
+.featured-projects-section .btn-switch-text:hover {
+    border-color: #913011;
+}
+
 .stats-wrapper {
     display: flex;
     flex-wrap: wrap;
     gap: 1.25rem;
-    margin-top: 32px;
+    margin-top: 64px;
 }
 
 .stat-card {
@@ -1462,10 +1466,7 @@ a {
     transition: background-color 0.25s ease;
     position: relative;
     overflow: hidden;
-}
-
-.stat-card:hover {
-    background-color: rgba(var(--accent-rgb) / 0.06);
+    color: red;
 }
 
 .stat-card:nth-child(2) {
@@ -1497,12 +1498,12 @@ a {
 
 .stat-symbol {
     font-family: var(--font-heading);
-    font-size: 1.05rem;
+    font-size: 24px;
     font-weight: 600;
     line-height: 1;
     margin-left: 3px;
     margin-top: 2px;
-    color: var(--white);
+    color: var(--accent);
 }
 
 .stat-label {
@@ -1609,10 +1610,10 @@ a {
 
 .stat-number {
     font-family: var(--font-alt);
-    font-size: 1.75rem;
-    font-weight: 700;
+    font-size: 48px;
+    font-weight: 600;
     line-height: 1;
-    color: var(--text);
+    color: white;
 }
 
 .stat-label {
@@ -1788,6 +1789,7 @@ a {
     width: 100%;
     height: auto;
     display: block;
+    fill: var(--accent);
 }
 
 .award-content {
@@ -1815,7 +1817,7 @@ a {
 }
 
 .award-desc {
-    font-size: 0.82rem;
+    font-size: 14px;
     line-height: 1.65;
     color: var(--text-muted);
     margin: 0;
@@ -1897,6 +1899,12 @@ a {
     height: 30px;
     width: auto;
     display: block;
+    opacity: 0.65;
+    cursor: pointer;
+}
+
+.brand-logo:hover svg {
+    opacity: 1;
 }
 
 @media (max-width: 991.98px) {
@@ -2014,16 +2022,17 @@ a {
 /* ----- Testimonial Section Styles ----- */
 .testimonial-wrapper {
     position: relative;
-    background-color: var(--bg);
+    background-color: transparent;
     font-family: var(--font-body);
     color: var(--text);
+    padding: 0;
 }
 
 .testimonial-dark-area {
     background-color: var(--dark);
     color: var(--light);
-    padding-top: 5.5rem;
-    padding-bottom: 11.5rem;
+    padding: 6.5rem;
+    padding-bottom: 12.5rem;
 }
 
 /* Eyebrow Label */
@@ -2288,9 +2297,10 @@ a {
 }
 
 .stat-label {
-    font-size: 0.85rem;
-    font-weight: 500;
+    font-size: 13px;
+    font-weight: 400;
     color: var(--dark);
+    text-wrap: nowrap;
 }
 
 .stat-label-upper {
@@ -2319,8 +2329,9 @@ a {
     background-color: var(--surface);
     color: var(--text);
     font-family: var(--font-body);
-    padding: 5.5rem 0 6.5rem;
+    padding: 9.5rem 0 6.5rem;
     overflow: hidden;
+    margin-top: -64px;
 }
 
 .insights-kicker {
