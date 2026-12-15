@@ -7,7 +7,7 @@ if (toggle) {
     root.dataset.theme = next;
     try {
       localStorage.setItem("theme", next);
-    } catch (e) {}
+    } catch (e) { }
   });
 }
 
@@ -24,10 +24,28 @@ const servicesSwiper = new Swiper(".services-grid-wrapper", {
   speed: 600,
   breakpoints: {
     768: { slidesPerView: 2.2, spaceBetween: 20 },
-    1200: { slidesPerView: 2.5 , spaceBetween: 18 },
+    1200: { slidesPerView: 2.5, spaceBetween: 18 },
   },
   navigation: {
     nextEl: ".services-next",
     prevEl: ".services-prev",
+  },
+});
+
+const projecstSwiper = new Swiper(".projects-grid-wrapper", {
+  slidesPerView: 1,
+  grabCursor: true,
+  speed: 600,
+  breakpoints: {
+    768: { slidesPerView: 1 },
+    1200: { slidesPerView: 1 },
+  },
+  effect: "cards",
+  fadeEffect: {
+    crossFade: true,
+  },
+  navigation: {
+    nextEl: ".project-next",
+    prevEl: ".project-prev",
   },
 });

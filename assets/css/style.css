@@ -1452,6 +1452,19 @@ textarea:focus::placeholder {
     border-color: #913011;
 }
 
+.projects-nav {
+    display: flex;
+    justify-content: end;
+    transform: translateY(-60px);
+    gap: 8px;
+    z-index: 1;
+    position: relative;
+    background-color: #121212;
+    width: max-content;
+    margin-inline-start: auto;
+    padding-top: 8px;
+}
+
 .stats-wrapper {
     display: flex;
     flex-wrap: wrap;
@@ -1520,11 +1533,12 @@ textarea:focus::placeholder {
     display: block;
     text-decoration: none;
     color: inherit;
+    background-color: #121212;
 }
 
 .project-media {
     width: 100%;
-    aspect-ratio: 1 / 1.06;
+    aspect-ratio: 1 / .95;
     background-color: #A6A6A6;
     overflow: hidden;
     margin-bottom: 1.25rem;
@@ -1550,6 +1564,7 @@ textarea:focus::placeholder {
     line-height: 1.2;
     margin-bottom: 0.45rem;
     letter-spacing: 0.01em;
+    padding-inline-start: 24px;
 }
 
 .project-tags {
@@ -1562,6 +1577,7 @@ textarea:focus::placeholder {
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: rgba(var(--text-rgb) / 0.8);
+    padding-inline-start: 24px;
 }
 
 @media (max-width: 991.98px) {
