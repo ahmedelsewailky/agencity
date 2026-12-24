@@ -17,4 +17,7 @@
     - Demos and project structure
 
 
-ODOMETER
+- Bootstrap Icons. 
+- Arabic Version.
+- SVG Images insteed of <svg>
+

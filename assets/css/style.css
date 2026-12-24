@@ -80,7 +80,7 @@
 }
 
 html {
-  scroll-behavior: auto !important;
+    scroll-behavior: auto !important;
 }
 
 body {
@@ -259,22 +259,33 @@ a {
 
 @media (min-width: 992px) and (hover: hover) and (pointer: fine) {
     .navbar .dropdown-menu {
+        display: block;
         top: 100%;
         inset-inline-start: 0;
         margin-top: 0;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(16px);
+        transition: opacity 0.25s ease, transform 0.25s ease,
+            visibility 0s linear 0.25s;
     }
 
     .navbar .dropdown:hover>.dropdown-menu,
     .navbar .dropdown:has(:focus-visible)>.dropdown-menu {
-        display: block;
-    }
-
-    .navbar .dropdown:not(:hover):not(:has(:focus-visible))>.dropdown-menu.show {
-        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        transition-delay: 0s;
     }
 
     .navbar .dropdown:hover>.dropdown-toggle::after {
         transform: rotate(180deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar .dropdown-menu {
+        transition: none;
     }
 }
 
@@ -393,7 +404,7 @@ a {
     position: absolute;
     content: '';
     top: -16px;
-    left: 6px;
+    left: 16px;
     border: 8px solid transparent;
     border-bottom-color: var(--bs-dropdown-bg);
 }
@@ -781,10 +792,6 @@ textarea:focus::placeholder {
     object-fit: cover;
     border: 4px solid rgb(255 252 252);
     margin-inline-start: -32px;
-}
-
-.avatar-stack img:first-child {
-    margin-left: 0;
 }
 
 .avatar-stack img:first-child {
@@ -1508,7 +1515,6 @@ textarea:focus::placeholder {
     transition: background-color 0.25s ease;
     position: relative;
     overflow: hidden;
-    color: red;
 }
 
 .stat-card:nth-child(2) {
@@ -1546,7 +1552,7 @@ textarea:focus::placeholder {
     font-size: 24px;
     font-weight: 600;
     line-height: 1;
-    margin-left: 3px;
+    margin-inline-start: 6px;
     margin-top: 2px;
     color: var(--accent);
 }
@@ -1810,6 +1816,10 @@ textarea:focus::placeholder {
     overflow: hidden;
 }
 
+.brands-section svg {
+  direction: ltr;
+}
+
 .brands-header {
     display: flex;
     align-items: center;
@@ -1939,18 +1949,23 @@ textarea:focus::placeholder {
 .team-info-box {
     background-color: var(--bg);
     flex: 1;
-    margin-left: -26px;
-    padding: 0.75rem 1.25rem 1.25rem 2.65rem;
+    margin-inline-start: -26px;          
+    padding-block: 0.75rem 1.25rem; 
+    padding-inline: 2.65rem 1.25rem;
     display: flex;
     flex-direction: column;
 }
 
 .team-handle {
-    align-self: flex-end;
+    /* align-self: flex-end; */
     font-size: 0.72rem;
     color: #000000;
     margin-bottom: 0.55rem;
     line-height: 1;
+}
+
+[dir=rtl] .team-handle {
+    align-self: flex-start;
 }
 
 .team-name {
@@ -1981,6 +1996,10 @@ textarea:focus::placeholder {
 .team-arrow-link:hover {
     color: var(--accent);
     transform: translateX(4px);
+}
+
+[dir=rtl] .team-arrow-link {
+    transform: scaleX(-1)
 }
 
 /* =============================================================================    TESTIMONAILS ===== */
@@ -2591,7 +2610,7 @@ textarea:focus::placeholder {
     margin: -7px 0 0 -7px;
     border-radius: 50%;
     pointer-events: none;
-    z-index: 9999;
+    z-index: 10000;
     opacity: 0;
     transition: opacity 0.2s ease, width 0.2s ease, height 0.2s ease,
         margin 0.2s ease, background-color 0.2s ease;
@@ -2886,10 +2905,6 @@ body.dark-theme .setting-action-btn:hover {
     transform: translateY(-101%);
 }
 
-.preloader.is-done .preloader-strip {
-    transform: translateY(-101%);
-}
-
 .preloader-content {
     position: absolute;
     inset: 0;
@@ -2974,7 +2989,7 @@ body.dark-theme .setting-action-btn:hover {
     right: 0;
     bottom: 0;
     height: 4px;
-    background: var(--white)29;
+    background: var(--white);
 }
 
 .preloader-progress-bar {
@@ -3002,4 +3017,56 @@ body.dark-theme .setting-action-btn:hover {
     .preloader-letter-inner {
         animation-duration: .01s;
     }
+}
+
+/* =============================================================================    RTL ===== */
+[dir="rtl"] :is(.services-next, .services-prev,
+    .project-next, .project-prev,
+    .testimonial-next, .testimonial-prev,
+    .insights-next, .insights-prev)>* {
+    display: inline-block;
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .btn-switch-text {
+  display: inline-flex;
+  align-items: center;
+}
+
+[dir="rtl"] .btn-switch-text > svg {
+  order: 1; 
+  scale: -1 1;
+}
+
+[dir="rtl"] .dropdown-menu::before {
+    left: auto;
+    right: 16px;
+}
+
+[dir="rtl"] .section-subtitle-icon svg {
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .stat-card {
+    border-radius: 56px 56px 56px 0;
+}
+
+[dir="rtl"] .stat-card:nth-child(2) {
+    border-radius: 56px 56px 0 56px;
+}
+
+[dir="rtl"]  .stat-card:nth-child(2)::before {
+    left: auto;
+    right: 20px;
+    border-radius: 66px 56px 0 56px;
+}
+
+[dir="rtl"] .odometer {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+[dir="rtl"] .team-card-footer {
+    direction: rtl;
 }

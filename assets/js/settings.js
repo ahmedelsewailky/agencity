@@ -148,7 +148,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (toggleDirBtn) {
             toggleDirBtn.addEventListener("click", function () {
                 const isCurrentlyRtl = document.documentElement.getAttribute("dir") === "rtl";
-                applyDirection(!isCurrentlyRtl, false);
+                applyDirection(!isCurrentlyRtl, true);
             });
         }
     }
