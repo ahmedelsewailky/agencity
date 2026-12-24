@@ -18,7 +18,8 @@
 
     <!-- Css files & libraries -->
     <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.min.css" id="bootstrapCss">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/libs/odometer/odometer-theme-minimal.min.css">
     <link rel="stylesheet" href="assets/fonts/font-faces.css">
     <link rel="stylesheet" href="assets/css/icons.css">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -27,6 +28,38 @@
 <body>
     <div id="app">
         <div class="app-wrapper">
+            <!-- ===================================    PRELOADER -->
+            <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading">
+
+                <div class="preloader-strips" aria-hidden="true">
+                    <span class="preloader-strip" style="--i:0"></span>
+                    <span class="preloader-strip" style="--i:1"></span>
+                    <span class="preloader-strip" style="--i:2"></span>
+                    <span class="preloader-strip" style="--i:3"></span>
+                    <span class="preloader-strip" style="--i:4"></span>
+                </div>
+
+                <div class="preloader-content">
+                    <div class="preloader-meta">
+                        <span class="preloader-meta-item">Digital Agency</span>
+                        <span class="preloader-meta-item"><span class="preloader-dot">●</span> Loading</span>
+                        <span class="preloader-meta-item">© 2026</span>
+                    </div>
+
+                    <div class="preloader-footer">
+                        <div class="preloader-brand" id="preloaderBrand" aria-hidden="true"></div>
+                        <div class="preloader-counter">
+                            <span class="preloader-counter-value" id="preloaderCount">0</span>
+                            <sup class="preloader-counter-symbol">%</sup>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="preloader-progress">
+                    <span class="preloader-progress-bar" id="preloaderBar"></span>
+                </div>
+            </div>
+
             <header class="app-header">
                 <!-- ===================================    TOPBAR -->
                 <div class="topbar d-none d-lg-block">
@@ -140,7 +173,7 @@
 
                                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                                     <li class="nav-item dropdown">
-                                        <button class="nav-link dropdown-toggle ps-lg-0 active"
+                                        <button type="button" class="nav-link dropdown-toggle ps-lg-0 active"
                                             data-bs-toggle="dropdown" aria-expanded="false">
                                             Home
                                         </button>
@@ -157,7 +190,7 @@
                                         <a class="nav-link" href="pages/about.html">About</a>
                                     </li>
                                     <li class="nav-item dropdown">
-                                        <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                        <button type="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
                                             aria-expanded="false">
                                             Pages
                                         </button>
@@ -170,7 +203,7 @@
                                         </ul>
                                     </li>
                                     <li class="nav-item dropdown">
-                                        <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                        <button type="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
                                             aria-expanded="false">
                                             Services
                                         </button>
@@ -182,7 +215,7 @@
                                         </ul>
                                     </li>
                                     <li class="nav-item dropdown">
-                                        <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                                        <button type="button" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
                                             aria-expanded="false">
                                             Blog
                                         </button>
@@ -363,7 +396,7 @@
                     </div>
                 </div>
 
-                <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+                <div class="modal fade" id="videoModal" tabindex="-1" aria-label="Video Player">
                     <div class="modal-dialog modal-dialog-centered modal-lg">
                         <div class="modal-content bg-dark border-0 rounded-0">
                             <div class="modal-header border-0">
@@ -380,8 +413,8 @@
                 </div>
             </header>
 
-
             <main class="app-main-content">
+                <!-- ===================================    SECTION: HERO -->
                 <section class="section hero-highlight-section">
                     <div class="container">
                         <div class="row g-0">
@@ -541,10 +574,12 @@
                     </div>
                 </section>
 
+
+                <!-- ===================================    SECTION: ABOUT -->
                 <section class="section about-agency-section p-0">
                     <div class="container-fluid p-0">
                         <div class="row g-0 align-items-stretch">
-                            <div class="col-12 col-lg-3 col-xl-3 left-visual-column" aria-label="Agency Hero Visual">
+                            <div class="col-12 col-lg-3 col-xl-3 left-visual-column">
                             </div>
 
                             <div class="col-12 col-lg-6 col-xl-6 d-flex align-items-center">
@@ -562,11 +597,11 @@
                                     </div>
 
                                     <h2 class="section-title">
-                                        <strong>Best Solutions</strong> <span>Incredible<br
-                                                class="d-none d-sm-inline" /> Business Success</span>
+                                        <strong>Best Solutions</strong> <span>Incredible<br class="d-none d-sm-inline">
+                                            Business Success</span>
                                     </h2>
 
-                                    <hr class="section-divider" />
+                                    <hr class="section-divider">
 
                                     <p class="section-description">
                                         Quisque eros habitant cron Iaculis intime elementum senectus blandit elementum
@@ -668,7 +703,7 @@
                             </div>
 
                             <div class="col-12 col-lg-3 col-xl-3 right-visual-area">
-                                <div class="secondary-image-box" aria-label="Secondary Agency Visual">
+                                <div class="secondary-image-box">
                                     <svg class="asterisk-decoration" viewBox="0 0 110 110" fill="none"
                                         xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                         <g transform="translate(55,55) rotate(14)">
@@ -687,6 +722,8 @@
                     </div>
                 </section>
 
+
+                <!-- ===================================    SECTION: SERVICES -->
                 <section class="section services-section">
                     <div class="container">
                         <div class="section-head row align-items-end gy-4 mb-4">
@@ -848,6 +885,8 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: PROJECTS -->
                 <section class="section featured-projects-section">
                     <div class="container">
                         <div class="row align-items-start gy-5 gx-lg-5">
@@ -885,20 +924,22 @@
                                         </svg>
 
                                         <span class="btn-text-wrap">
-                                            <span class="btn-text" data-text="EXPLORE ALL SERVICES">EXPLORE ALL
-                                                SERVICES</span>
+                                            <span class="btn-text" data-text="Discover More Creative">Discover More
+                                                Creative</span>
                                         </span>
                                     </a>
                                 </div>
 
                                 <div class="stats-wrapper">
                                     <div class="stat-card">
-                                        <div class="stat-number">35<span class="stat-symbol">+</span></div>
+                                        <div class="stat-number"><span class="odometer" data-count="35">0</span><span
+                                                class="stat-symbol">+</span></div>
                                         <div class="stat-label">Projects Completed</div>
                                     </div>
 
                                     <div class="stat-card">
-                                        <div class="stat-number">98<span class="stat-symbol">%</span></div>
+                                        <div class="stat-number"><span class="odometer" data-count="98">0</span><span
+                                                class="stat-symbol">%</span></div>
                                         <div class="stat-label">Success Rated</div>
                                     </div>
                                 </div>
@@ -949,7 +990,7 @@
                                             </a>
                                         </div>
                                     </div>
-                                    
+
                                     <div class="projects-nav">
                                         <button type="button" class="swiper-circle-btn project-prev"
                                             aria-label="Previous service">
@@ -974,6 +1015,8 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: WHYCHOOSE -->
                 <section class="section why-choose-section">
                     <div class="container-fluid px-0">
                         <div class="row g-0 align-items-stretch">
@@ -1012,7 +1055,8 @@
                                                 alt="Team member 4" class="avatar-stack__item">
                                         </div>
                                         <div>
-                                            <div class="stat-number">21K</div>
+                                            <div class="stat-number"><span class="odometer" data-count="21">0</span>k
+                                            </div>
                                             <div class="stat-label">Expert Team &nbsp;members</div>
                                         </div>
                                     </div>
@@ -1100,6 +1144,8 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: AWARDS -->
                 <section class="section awards-section">
                     <div class="container">
                         <div class="text-center mb-5 pb-lg-2">
@@ -1126,7 +1172,7 @@
                                 <div class="award-item">
                                     <div class="award-badge-wrap">
                                         <svg viewBox="0 0 180 155" fill="currentColor"
-                                            xmlns="http://www.w3.org/2000/svg" aria-label="Award Badge">
+                                            xmlns="http://www.w3.org/2000/svg">
                                             <!-- Left Laurel -->
                                             <path d="M56 144 C32 134, 14 110, 12 80 C10 52, 24 26, 46 14" fill="none"
                                                 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
@@ -1203,7 +1249,7 @@
                                 <div class="award-item">
                                     <div class="award-badge-wrap">
                                         <svg viewBox="0 0 180 155" fill="currentColor"
-                                            xmlns="http://www.w3.org/2000/svg" aria-label="Award Badge">
+                                            xmlns="http://www.w3.org/2000/svg">
                                             <path d="M56 144 C32 134, 14 110, 12 80 C10 52, 24 26, 46 14" fill="none"
                                                 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
                                             <ellipse cx="42" cy="134" rx="8" ry="3.2" transform="rotate(-25 42 134)" />
@@ -1275,7 +1321,7 @@
                                 <div class="award-item">
                                     <div class="award-badge-wrap">
                                         <svg viewBox="0 0 180 155" fill="currentColor"
-                                            xmlns="http://www.w3.org/2000/svg" aria-label="Award Badge">
+                                            xmlns="http://www.w3.org/2000/svg">
                                             <path d="M56 144 C32 134, 14 110, 12 80 C10 52, 24 26, 46 14" fill="none"
                                                 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
                                             <ellipse cx="42" cy="134" rx="8" ry="3.2" transform="rotate(-25 42 134)" />
@@ -1347,7 +1393,7 @@
                                 <div class="award-item">
                                     <div class="award-badge-wrap">
                                         <svg viewBox="0 0 180 155" fill="currentColor"
-                                            xmlns="http://www.w3.org/2000/svg" aria-label="Award Badge">
+                                            xmlns="http://www.w3.org/2000/svg">
                                             <path d="M56 144 C32 134, 14 110, 12 80 C10 52, 24 26, 46 14" fill="none"
                                                 stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
                                             <ellipse cx="42" cy="134" rx="8" ry="3.2" transform="rotate(-25 42 134)" />
@@ -1417,6 +1463,8 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: BRANDS -->
                 <section class="sectoin brands-section">
                     <div class="brands-header">
                         <h3 class="brands-heading">We worked with global largest brands</h3>
@@ -1554,6 +1602,8 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: TEAM WORK -->
                 <section class="section team-section">
                     <div class="container">
                         <div class="mb-5">
@@ -1689,6 +1739,8 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: TESTIMONIALS -->
                 <section class="section testimonial-section">
                     <div class="testimonial-dark-area">
                         <div class="container">
@@ -1720,8 +1772,8 @@
                                         More than <strong>+16k</strong> Customers Reviews
                                     </p>
 
-                                    <div class="slider-controls">
-                                        <button type="button" class="btn-slider-nav" id="testimonialPrev"
+                                    <div class="testimonials-swiper-control">
+                                        <button type="button" class="testimonial-prev"
                                             aria-label="Previous testimonial">
                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
                                                 stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
@@ -1729,8 +1781,7 @@
                                                 <path d="M13 8H3M7 4L3 8l4 4" />
                                             </svg>
                                         </button>
-                                        <button type="button" class="btn-slider-nav" id="testimonialNext"
-                                            aria-label="Next testimonial">
+                                        <button type="button" class="testimonial-next" aria-label="Next testimonial">
                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
                                                 stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
                                                 stroke-linejoin="round">
@@ -1740,54 +1791,210 @@
                                     </div>
                                 </div>
 
-                                <!-- Center Column: Portrait / Media Box -->
-                                <div class="col-lg-3 col-md-5">
-                                    <div class="testimonial-media-box" id="testimonialMedia">
-                                        <!-- Empty gray placeholder matching screenshot; swap for <img> when ready -->
-                                    </div>
-                                </div>
 
-                                <!-- Right Column: Rating, Tags, Quote & Author -->
-                                <div class="col-lg-5 col-md-7 ps-lg-4">
-                                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
-                                        &#9733;&#9733;&#9733;&#9733;&#9733;
-                                    </div>
+                                <div class="col-lg-8">
+                                    <div class="testimonial-grid-wrapper swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="row">
+                                                    <div class="col-lg-4 col-md-5">
+                                                        <div class="testimonial-media-box">
+                                                            <img src="https://placehold.co/265x375"
+                                                                alt="Ramzy Mansour - CEO, AgencyPro World LLC">
+                                                        </div>
+                                                    </div>
 
-                                    <div class="testimonial-badges" id="testimonialBadges">
-                                        <span class="testimonial-pill">
-                                            <span aria-hidden="true">&#128640;</span> Launched in 4 weeks
-                                        </span>
-                                        <span class="testimonial-pill">
-                                            <span aria-hidden="true">&#127775;</span> 3D Motion Design
-                                        </span>
-                                    </div>
+                                                    <div class="col-lg-8 col-md-7 ps-lg-4">
+                                                        <div class="testimonial-stars">
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-outline"></i>
+                                                        </div>
 
-                                    <hr class="testimonial-divider">
+                                                        <div class="testimonial-badges">
+                                                            <span class="testimonial-pill">
+                                                                <span aria-hidden="true">&#128640;</span> Launched in 4
+                                                                weeks
+                                                            </span>
+                                                            <span class="testimonial-pill">
+                                                                <span aria-hidden="true">&#127775;</span> 3D Motion
+                                                                Design
+                                                            </span>
+                                                        </div>
 
-                                    <blockquote class="testimonial-quote-text" id="testimonialQuote">
-                                        &ldquo;There are many variations of passages of Lorem Ipsum available, but the
-                                        majority have
-                                        suffered alteration in some form, by injected humour, or randomised words which
-                                        don't look even
-                                        slightly believable. If you are going to use a passage of Lorem Ipsum, you need
-                                        to be sure there
-                                        isn't anything embarrassing hidden in the middle of text&rdquo;
-                                    </blockquote>
+                                                        <hr class="testimonial-divider">
 
-                                    <div class="d-flex align-items-end justify-content-between gap-3">
-                                        <div>
-                                            <div class="testimonial-author-name" id="testimonialAuthor">Ramzy Mansour
+                                                        <blockquote class="testimonial-quote-text">
+                                                            &ldquo;There are many variations of passages of Lorem Ipsum
+                                                            available, but the
+                                                            majority have
+                                                            suffered alteration in some form, by injected humour, or
+                                                            randomised words which
+                                                            don't look even
+                                                            slightly believable. If you are going to use a passage of
+                                                            Lorem Ipsum, you need
+                                                            to be sure there
+                                                            isn't anything embarrassing hidden in the middle of
+                                                            text&rdquo;
+                                                        </blockquote>
+
+                                                        <div
+                                                            class="d-flex align-items-end justify-content-between gap-3">
+                                                            <div>
+                                                                <div class="testimonial-author-name">Ramzy Mansour
+                                                                </div>
+                                                                <div class="testimonial-author-role">CEO, AgencyPro
+                                                                    World LLC</div>
+                                                            </div>
+
+                                                            <svg class="testimonial-quote-icon" viewBox="0 0 48 40"
+                                                                fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                                aria-hidden="true">
+                                                                <path
+                                                                    d="M18.5 3.5H4.5V19.5H12.5C12.5 25.5 9.2 29.2 4.5 31.2V36.5C13.8 34.2 18.5 27.5 18.5 18.5V3.5ZM43.5 3.5H29.5V19.5H37.5C37.5 25.5 34.2 29.2 29.5 31.2V36.5C38.8 34.2 43.5 27.5 43.5 18.5V3.5Z"
+                                                                    stroke="currentColor" stroke-width="1.75"
+                                                                    stroke-linejoin="round" />
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
                                             </div>
-                                            <div class="testimonial-author-role" id="testimonialRole">CEO, AgencyPro
-                                                World LLC</div>
-                                        </div>
 
-                                        <svg class="testimonial-quote-icon" viewBox="0 0 48 40" fill="none"
-                                            xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                            <path
-                                                d="M18.5 3.5H4.5V19.5H12.5C12.5 25.5 9.2 29.2 4.5 31.2V36.5C13.8 34.2 18.5 27.5 18.5 18.5V3.5ZM43.5 3.5H29.5V19.5H37.5C37.5 25.5 34.2 29.2 29.5 31.2V36.5C38.8 34.2 43.5 27.5 43.5 18.5V3.5Z"
-                                                stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
-                                        </svg>
+                                            <div class="swiper-slide">
+                                                <div class="row">
+                                                    <div class="col-lg-4 col-md-5">
+                                                        <div class="testimonial-media-box">
+                                                            <img src="https://placehold.co/265x375"
+                                                                alt="Ramzy Mansour - CEO, AgencyPro World LLC">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-8 col-md-7 ps-lg-4">
+                                                        <div class="testimonial-stars">
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-outline"></i>
+                                                        </div>
+
+                                                        <div class="testimonial-badges">
+                                                            <span class="testimonial-pill">
+                                                                <span aria-hidden="true">&#128640;</span> Launched in 4
+                                                                weeks
+                                                            </span>
+                                                            <span class="testimonial-pill">
+                                                                <span aria-hidden="true">&#127775;</span> 3D Motion
+                                                                Design
+                                                            </span>
+                                                        </div>
+
+                                                        <hr class="testimonial-divider">
+
+                                                        <blockquote class="testimonial-quote-text">
+                                                            &ldquo;There are many variations of passages of Lorem Ipsum
+                                                            available, but the
+                                                            majority have
+                                                            suffered alteration in some form, by injected humour, or
+                                                            randomised words which
+                                                            don't look even
+                                                            slightly believable. If you are going to use a passage of
+                                                            Lorem Ipsum, you need
+                                                            to be sure there
+                                                            isn't anything embarrassing hidden in the middle of
+                                                            text&rdquo;
+                                                        </blockquote>
+
+                                                        <div
+                                                            class="d-flex align-items-end justify-content-between gap-3">
+                                                            <div>
+                                                                <div class="testimonial-author-name">Hazem Attef
+                                                                </div>
+                                                                <div class="testimonial-author-role">CEO, AgencyPro
+                                                                    World LLC</div>
+                                                            </div>
+
+                                                            <svg class="testimonial-quote-icon" viewBox="0 0 48 40"
+                                                                fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                                aria-hidden="true">
+                                                                <path
+                                                                    d="M18.5 3.5H4.5V19.5H12.5C12.5 25.5 9.2 29.2 4.5 31.2V36.5C13.8 34.2 18.5 27.5 18.5 18.5V3.5ZM43.5 3.5H29.5V19.5H37.5C37.5 25.5 34.2 29.2 29.5 31.2V36.5C38.8 34.2 43.5 27.5 43.5 18.5V3.5Z"
+                                                                    stroke="currentColor" stroke-width="1.75"
+                                                                    stroke-linejoin="round" />
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="swiper-slide">
+                                                <div class="row">
+                                                    <div class="col-lg-4 col-md-5">
+                                                        <div class="testimonial-media-box">
+                                                            <img src="https://placehold.co/265x375"
+                                                                alt="Ramzy Mansour - CEO, AgencyPro World LLC">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-8 col-md-7 ps-lg-4">
+                                                        <div class="testimonial-stars">
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-fill"></i>
+                                                            <i class="ag ag-star-outline"></i>
+                                                        </div>
+
+                                                        <div class="testimonial-badges">
+                                                            <span class="testimonial-pill">
+                                                                <span aria-hidden="true">&#128640;</span> Launched in 4
+                                                                weeks
+                                                            </span>
+                                                            <span class="testimonial-pill">
+                                                                <span aria-hidden="true">&#127775;</span> 3D Motion
+                                                                Design
+                                                            </span>
+                                                        </div>
+
+                                                        <hr class="testimonial-divider">
+
+                                                        <blockquote class="testimonial-quote-text">
+                                                            &ldquo;There are many variations of passages of Lorem Ipsum
+                                                            available, but the
+                                                            majority have
+                                                            suffered alteration in some form, by injected humour, or
+                                                            randomised words which
+                                                            don't look even
+                                                            slightly believable. If you are going to use a passage of
+                                                            Lorem Ipsum, you need
+                                                            to be sure there
+                                                            isn't anything embarrassing hidden in the middle of
+                                                            text&rdquo;
+                                                        </blockquote>
+
+                                                        <div
+                                                            class="d-flex align-items-end justify-content-between gap-3">
+                                                            <div>
+                                                                <div class="testimonial-author-name">Shahd Ali
+                                                                </div>
+                                                                <div class="testimonial-author-role">CEO, AgencyPro
+                                                                    World LLC</div>
+                                                            </div>
+                                                            <svg class="testimonial-quote-icon" viewBox="0 0 48 40"
+                                                                fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                                aria-hidden="true">
+                                                                <path
+                                                                    d="M18.5 3.5H4.5V19.5H12.5C12.5 25.5 9.2 29.2 4.5 31.2V36.5C13.8 34.2 18.5 27.5 18.5 18.5V3.5ZM43.5 3.5H29.5V19.5H37.5C37.5 25.5 34.2 29.2 29.5 31.2V36.5C38.8 34.2 43.5 27.5 43.5 18.5V3.5Z"
+                                                                    stroke="currentColor" stroke-width="1.75"
+                                                                    stroke-linejoin="round" />
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -1804,7 +2011,8 @@
                                             <div class="col-sm-6 col-md-3">
                                                 <div class="stat-block stat-block-1">
                                                     <div class="stat-number-row">
-                                                        <span>98</span><span class="stat-suffix-lg">%</span>
+                                                        <span class="odometer" data-count="98">0</span><span
+                                                            class="stat-suffix-lg">%</span>
                                                     </div>
                                                     <div class="stat-label stat-label-upper">CLIENTS SATISFACTION</div>
                                                 </div>
@@ -1813,7 +2021,9 @@
                                             <div class="col-sm-6 col-md-3">
                                                 <div class="stat-block stat-block-2">
                                                     <div class="stat-number-row">
-                                                        <span>4.8</span><span class="stat-suffix-lg">/5.0</span>
+                                                        <span class="odometer" data-count="4.8"
+                                                            data-odometer-format="(,ddd).d">0</span><span
+                                                            class="stat-suffix-lg">/5.0</span>
                                                     </div>
                                                     <div class="stat-label">Average Rating</div>
                                                 </div>
@@ -1822,7 +2032,8 @@
                                             <div class="col-sm-6 col-md-3">
                                                 <div class="stat-block stat-block-3">
                                                     <div class="stat-number-row">
-                                                        <span>200</span><span class="stat-suffix-sm">+</span>
+                                                        <span class="odometer" data-count="200">0</span><span
+                                                            class="stat-suffix-sm">+</span>
                                                     </div>
                                                     <div class="stat-label">Clients Review</div>
                                                 </div>
@@ -1831,7 +2042,8 @@
                                             <div class="col-sm-6 col-md-3">
                                                 <div class="stat-block stat-block-4">
                                                     <div class="stat-number-row">
-                                                        <span>45</span><span class="stat-suffix-sm">+</span>
+                                                        <span class="odometer" data-count="45">0</span><span
+                                                            class="stat-suffix-sm">+</span>
                                                     </div>
                                                     <div class="stat-label">Projects Delivered</div>
                                                 </div>
@@ -1844,27 +2056,32 @@
                     </div>
                 </section>
 
+                
+                <!-- ===================================    SECTION: INSIGHTS -->
                 <section class="section insights-section">
                     <div class="container">
                         <div class="row align-items-end justify-content-between mb-5 gy-4">
                             <div class="col-lg-8">
-                                <div class="insights-kicker">
-                                    <svg width="26" height="22" viewBox="0 0 26 22" fill="none"
-                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                        <circle cx="17.5" cy="11" r="7.5" fill="var(--text)" />
-                                        <path d="M0 1L16.5 11L0 21V1Z" fill="var(--accent)" />
-                                    </svg>
-                                    <span>INSIGHTS</span>
+                                <div class="section-subtitle">
+                                    <span class="section-subtitle-icon" aria-hidden="true">
+                                        <svg width="31" height="24" viewBox="0 0 31 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <circle cx="20.5" cy="12" r="9.5" fill="#222222" />
+                                            <polygon points="0,0 18.5,12 0,24" fill="#E86942" />
+                                        </svg>
+                                    </span>
+                                    <span class="section-subtitle-text">INSIGHTS</span>
                                 </div>
-                                <h2 class="insights-heading">
-                                    <span class="insights-heading-light">Explore Our Latest Creative</span>
-                                    <span class="insights-heading-bold">Stories &amp; Insights</span>
+
+                                <h2 class="section-title">
+                                    <strong>Explore Our Latest Creative</strong> <span> <br> Stories &amp;
+                                        Insights</span>
                                 </h2>
                             </div>
 
                             <div class="col-lg-auto d-flex justify-content-lg-end">
                                 <div class="insights-nav-group">
-                                    <button type="button" class="swiper-circle-btn services-prev"
+                                    <button type="button" class="swiper-circle-btn insights-prev"
                                         aria-label="Previous service">
                                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -1873,7 +2090,7 @@
                                         </svg>
                                     </button>
 
-                                    <button type="button" class="swiper-circle-btn services-next"
+                                    <button type="button" class="swiper-circle-btn insights-next"
                                         aria-label="Next service">
                                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -1885,11 +2102,9 @@
                             </div>
                         </div>
 
-                        <!-- Cards Grid -->
-                        <div class="row g-4">
-                            <!-- Card 1 -->
-                            <div class="col-lg-4 col-md-6">
-                                <article class="blog-card">
+                        <div class="insights-grid-wrapper swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide blog-card">
                                     <div class="blog-card-thumb"></div>
                                     <div class="blog-card-body">
                                         <div class="blog-card-meta">
@@ -1910,20 +2125,17 @@
                                             </a>
                                         </div>
                                     </div>
-                                </article>
-                            </div>
+                                </div>
 
-                            <!-- Card 2 -->
-                            <div class="col-lg-4 col-md-6">
-                                <article class="blog-card">
+                                <div class="swiper-slide blog-card">
                                     <div class="blog-card-thumb"></div>
                                     <div class="blog-card-body">
                                         <div class="blog-card-meta">
-                                            <span class="blog-card-category">DEVELOPMENT</span>
+                                            <span class="blog-card-category">FINANCE</span>
                                             <span class="blog-card-date"> - OCT 30,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">Emerging Digital Design Trends That Will
-                                            Shape Future</a>
+                                        <a href="#" class="blog-card-title">How Digital Design Is Shaping the Future of
+                                            Tomorrow</a>
                                         <div class="blog-card-footer">
                                             <a href="#" class="blog-card-link">
                                                 <span>READ MORE</span>
@@ -1936,19 +2148,17 @@
                                             </a>
                                         </div>
                                     </div>
-                                </article>
-                            </div>
+                                </div>
 
-                            <!-- Card 3 -->
-                            <div class="col-lg-4 col-md-6">
-                                <article class="blog-card">
+                                <div class="swiper-slide blog-card">
                                     <div class="blog-card-thumb"></div>
                                     <div class="blog-card-body">
                                         <div class="blog-card-meta">
-                                            <span class="blog-card-category">BRANDING</span>
+                                            <span class="blog-card-category">FINANCE</span>
                                             <span class="blog-card-date"> - OCT 30,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">Building a Strong Brand That Stands Ou</a>
+                                        <a href="#" class="blog-card-title">How Digital Design Is Shaping the Future of
+                                            Tomorrow</a>
                                         <div class="blog-card-footer">
                                             <a href="#" class="blog-card-link">
                                                 <span>READ MORE</span>
@@ -1961,20 +2171,86 @@
                                             </a>
                                         </div>
                                     </div>
-                                </article>
+                                </div>
+
+                                <div class="swiper-slide blog-card">
+                                    <div class="blog-card-thumb"></div>
+                                    <div class="blog-card-body">
+                                        <div class="blog-card-meta">
+                                            <span class="blog-card-category">FINANCE</span>
+                                            <span class="blog-card-date"> - OCT 30,2026</span>
+                                        </div>
+                                        <a href="#" class="blog-card-title">How Digital Design Is Shaping the Future of
+                                            Tomorrow</a>
+                                        <div class="blog-card-footer">
+                                            <a href="#" class="blog-card-link">
+                                                <span>READ MORE</span>
+                                                <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1 8.5H13.5M13.5 8.5L10.5 5.5" stroke="currentColor"
+                                                        stroke-width="1.25" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide blog-card">
+                                    <div class="blog-card-thumb"></div>
+                                    <div class="blog-card-body">
+                                        <div class="blog-card-meta">
+                                            <span class="blog-card-category">FINANCE</span>
+                                            <span class="blog-card-date"> - OCT 30,2026</span>
+                                        </div>
+                                        <a href="#" class="blog-card-title">How Digital Design Is Shaping the Future of
+                                            Tomorrow</a>
+                                        <div class="blog-card-footer">
+                                            <a href="#" class="blog-card-link">
+                                                <span>READ MORE</span>
+                                                <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1 8.5H13.5M13.5 8.5L10.5 5.5" stroke="currentColor"
+                                                        stroke-width="1.25" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide blog-card">
+                                    <div class="blog-card-thumb"></div>
+                                    <div class="blog-card-body">
+                                        <div class="blog-card-meta">
+                                            <span class="blog-card-category">FINANCE</span>
+                                            <span class="blog-card-date"> - OCT 30,2026</span>
+                                        </div>
+                                        <a href="#" class="blog-card-title">How Digital Design Is Shaping the Future of
+                                            Tomorrow</a>
+                                        <div class="blog-card-footer">
+                                            <a href="#" class="blog-card-link">
+                                                <span>READ MORE</span>
+                                                <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M1 8.5H13.5M13.5 8.5L10.5 5.5" stroke="currentColor"
+                                                        stroke-width="1.25" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </section>
             </main>
 
-
-            <section class="app-footer">
-                <!-- Top Info & Newsletter -->
+            <footer class="app-footer">
                 <div class="footer-top">
                     <div class="container">
                         <div class="row align-items-center">
-                            <!-- Address & Contact -->
                             <div class="col-lg-6 footer-col-divider">
                                 <div class="row gy-4">
                                     <div class="col-sm-6">
@@ -1994,7 +2270,6 @@
                                 </div>
                             </div>
 
-                            <!-- Newsletter -->
                             <div class="col-lg-5 offset-lg-1 ps-lg-5">
                                 <h3 class="footer-newsletter-title">Subscribe Newsletter's</h3>
                                 <form class="footer-newsletter-form" action="#" method="post">
@@ -2007,14 +2282,12 @@
                     </div>
                 </div>
 
-                <!-- Oversized Brand Wordmark -->
                 <div class="container">
                     <div class="footer-wordmark-wrap" aria-hidden="true">
                         <h6>AGENCITY</h6>
                     </div>
                 </div>
 
-                <!-- Bottom Copyright, Socials & Nav -->
                 <div class="footer-bottom">
                     <div class="container">
                         <div class="row align-items-center gy-3">
@@ -2067,7 +2340,7 @@
                         </div>
                     </div>
                 </div>
-            </section>
+            </footer>
         </div>
     </div>
 
@@ -2169,13 +2442,10 @@
     </div>
 
     <!-- Floating Settings Dock (Right Side) -->
-    <div class="floating-settings" id="floatingSettings" aria-label="Quick settings">
-        <!-- Expandable Drawer -->
+    <div class="floating-settings" id="floatingSettings">
         <div class="settings-drawer" id="settingsDrawer">
-            <!-- 1. Toggle Theme (Light / Dark) -->
             <button type="button" class="setting-action-btn" id="toggleThemeBtn" title="Toggle Theme"
                 aria-label="Toggle Theme">
-                <!-- Moon / Sun Icon -->
                 <svg class="icon-moon" viewBox="0 0 24 24">
                     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
                 </svg>
@@ -2193,7 +2463,6 @@
                 <span class="setting-label">Theme</span>
             </button>
 
-            <!-- 2. Scroll To Top -->
             <button type="button" class="setting-action-btn" id="scrollTopBtn" title="Back to Top"
                 aria-label="Back to Top">
                 <svg viewBox="0 0 24 24">
@@ -2204,7 +2473,6 @@
                 <span class="setting-label">Top</span>
             </button>
 
-            <!-- 3. Toggle Direction (LTR / RTL Arabic) -->
             <button type="button" class="setting-action-btn" id="toggleDirBtn" title="Switch to Arabic (RTL)"
                 aria-label="Switch Direction">
                 <svg viewBox="0 0 24 24">
@@ -2217,7 +2485,6 @@
             </button>
         </div>
 
-        <!-- Main Floating Cog Trigger -->
         <button type="button" class="settings-trigger" id="settingsTrigger" title="Settings" aria-label="Open Settings">
             <svg class="cog-icon" viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="3" />
@@ -2230,11 +2497,15 @@
     <!-- Javascript files & libraries -->
     <script src="assets/libs/jquery/jquery.min.js"></script>
     <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+    <script src="assets/libs/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/libs/odometer/odometer.min.js"></script>
+    <script src="assets/libs/lenis/lenis.min.js"></script>
     <script src="assets/js/preloader.js"></script>
     <script src="assets/js/cursor.js"></script>
     <script src="assets/js/progress-scroll.js"></script>
     <script src="assets/js/settings.js"></script>
+    <script src="assets/js/swipers.js"></script>
+    <script src="assets/js/odometer.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
 
