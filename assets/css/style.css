@@ -3070,3 +3070,13 @@ body.dark-theme .setting-action-btn:hover {
 [dir="rtl"] .team-card-footer {
     direction: rtl;
 }
+
+[dir="rtl"] :is(input[type="email"], input[type="tel"], input[type="url"]) {
+    direction: ltr;
+    text-align: right;
+}
+
+[dir="rtl"] .footer-newsletter-form {
+    padding-left: 0.45rem;
+    padding-right: 1.75rem;
+}
