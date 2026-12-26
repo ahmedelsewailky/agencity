@@ -112,6 +112,9 @@ a {
     background: linear-gradient(to bottom, rgb(232 117 80 / 5%) 0%, transparent 100%);
 }
 
+.ti {
+    font-size: 24px;
+}
 /* =============================================================================    TOPBAR ===== */
 .topbar {
     padding: 20px 0;
@@ -627,11 +630,13 @@ textarea:focus::placeholder {
     }
 }
 
-.btn:has(svg):hover svg {
-    transform: rotate(-45deg);
+.btn:has(svg):hover svg,
+.btn:has(i):hover i {
+    transform: rotate(45deg);
 }
 
-.btn svg {
+.btn svg,
+.btn i {
     transition: 0.3s ease;
 }
 
@@ -1660,7 +1665,7 @@ textarea:focus::placeholder {
 @media (min-width: 992px) {
     .why-choose-feature-box {
         width: calc(100% + 125px);
-        padding-right: 3.25rem;
+        padding-inline-end: 3.25rem;
     }
 }
 
@@ -1778,7 +1783,7 @@ textarea:focus::placeholder {
     color: var(--text-muted);
     padding-bottom: 0.65rem;
     margin-bottom: 1rem;
-    border-bottom: 1px solid var(--text);
+    border-bottom: 1px dashed #adacac;
 }
 
 .award-title {
@@ -3033,9 +3038,10 @@ body.dark-theme .setting-action-btn:hover {
   align-items: center;
 }
 
-[dir="rtl"] .btn-switch-text > svg {
+[dir="rtl"] .btn-switch-text > svg,
+[dir="rtl"] .btn-switch-text > i {
   order: 1; 
-  scale: -1 1;
+  /* scale: -1 1; */
 }
 
 [dir="rtl"] .dropdown-menu::before {
