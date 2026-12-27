@@ -2521,7 +2521,7 @@ textarea:focus::placeholder {
     padding-top: 0.75rem;
 }
 
-.footer-wordmark-wrap h6 {
+.footer-wordmark-wrap span {
     font-size: 242px;
     font-weight: 900;
     text-align: center;
