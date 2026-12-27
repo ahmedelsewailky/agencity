@@ -24,3 +24,16 @@
 - Dark Theme
 - Fixing Gimini issues
 - Responsize "Mobile First" Please!
+
+
+
+
+blog.html
+blog-single.html
+pricing.html
+error.html
+faqs.html
+about
+services
+blog
+contact

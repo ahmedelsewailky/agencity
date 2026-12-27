@@ -30,7 +30,7 @@
     <div id="app">
         <div class="app-wrapper">
             <!-- ===================================    PRELOADER -->
-            <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading">
+            <!-- <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading">
 
                 <div class="preloader-strips" aria-hidden="true">
                     <span class="preloader-strip" style="--i:0"></span>
@@ -59,7 +59,7 @@
                 <div class="preloader-progress">
                     <span class="preloader-progress-bar" id="preloaderBar"></span>
                 </div>
-            </div>
+            </div> -->
 
             <header class="app-header">
                 <!-- ===================================    TOPBAR -->
@@ -87,7 +87,7 @@
                                             </div>
                                             <div class="contact-item-details">
                                                 <span class="item-label">Call Us:</span>
-                                                <span class="item-value">+20 123-456-789</span>
+                                                <a href="tel:+20123456789" class="item-value">+20 123 456 789</a>
                                             </div>
                                         </div>
 
@@ -97,7 +97,8 @@
                                             </div>
                                             <div class="contact-item-details">
                                                 <span class="item-label">Email Us:</span>
-                                                <span class="item-value">hello@example.com</span>
+                                                <a href="mailto:hello@example.com"
+                                                    class="item-value">hello@example.com</a>
                                             </div>
                                         </div>
 
@@ -146,8 +147,8 @@
                             <i class="ag ag-menu-alt-05"></i>
                         </button>
 
-                        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbarMenu" role="dialog"
-                            aria-labelledby="offcanvasNavbarLabel">
+                        <div class="offcanvas offcanvas-start nav-drawer" tabindex="-1" id="offcanvasNavbarMenu"
+                            role="dialog" aria-labelledby="offcanvasNavbarLabel">
                             <div class="offcanvas-header">
                                 <a href="home-1.html" class="template-brand">
                                     <div class="brand-icon">
@@ -192,11 +193,11 @@
                                             Pages
                                         </button>
                                         <ul class="dropdown-menu">
-                                            <li><a class="dropdown-item" href="#">Pricing</a></li>
-                                            <li><a class="dropdown-item" href="#">Team</a></li>
-                                            <li><a class="dropdown-item" href="#">Team Details</a></li>
-                                            <li><a class="dropdown-item" href="#">Faq's</a></li>
-                                            <li><a class="dropdown-item" href="#">Error Page</a></li>
+                                            <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                            <li><a class="dropdown-item" href="team.html">Team</a></li>
+                                            <li><a class="dropdown-item" href="team-single.html">Team Details</a></li>
+                                            <li><a class="dropdown-item" href="faqs.html">Faq's</a></li>
+                                            <li><a class="dropdown-item" href="error.html">Error Page</a></li>
                                         </ul>
                                     </li>
                                     <li class="nav-item dropdown">
@@ -234,24 +235,26 @@
 
                                     <h3 class="offcanvas-title">Get in touch</h3>
 
-                                    <p>Have a question, a partnership idea, or hunting for a thoughtful everyday staple?
+                                    <p>Have a question, a partnership idea, or Looking to launch a product, refresh your
+                                        brand, or build a custom web platform?
                                         Reach out—we’d love
                                         to chat.</p>
 
                                     <div class="contact-info-items">
                                         <div class="contact-item">
                                             <span class="item-label">Email</span>
-                                            <span class="item-value">hello@example.com</span>
+                                            <a href="mailto:hello@example.com" class="item-value">hello@example.com</a>
                                         </div>
 
                                         <div class="contact-item">
                                             <span class="item-label">Phone Number</span>
-                                            <span class="item-value">(+20) 123-456-789</span>
+                                            <a href="tel:+20123456789" class="item-value">+20 123 456 789</a>
                                         </div>
 
                                         <div class="contact-item">
                                             <span class="item-label">Address</span>
-                                            <span class="item-value">123 creative street, cairo, egypt</span>
+                                            <span class="item-value">15th Street, Fifth Settlement, New Cairo,
+                                                Egypt</span>
                                         </div>
                                     </div>
                                 </div>
@@ -678,7 +681,8 @@
                             </div>
 
                             <div class="col-12 col-lg-3 col-xl-3 right-visual-area">
-                                <div class="secondary-image-box" style="--bg: url('/assets/img/placeholders/245x295.svg')">
+                                <div class="secondary-image-box"
+                                    style="--bg: url('/assets/img/placeholders/245x295.svg')">
                                     <svg class="asterisk-decoration" viewBox="0 0 110 110" fill="none"
                                         xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                         <g transform="translate(55,55) rotate(14)">
@@ -751,9 +755,7 @@
                                             <div class="service-card-body">
                                                 <h3 class="service-title">Web Design &amp; Development</h3>
                                                 <p class="service-desc">
-                                                    There are many variations of passages of Lorem Ipsum available, but
-                                                    the
-                                                    majority have suffered alteration in some form, by injected humour
+                                                    We craft responsive websites and scalable web applications tailored to your business goals and user experience.
                                                 </p>
                                                 <div class="service-footer">
                                                     <a href="#web-design" class="learn-more-link">
@@ -883,7 +885,7 @@
                                             <span class="btn-text" data-text="Discover More Creative">Discover More
                                                 Creative</span>
                                         </span>
-                                        
+
                                         <i class="bi bi-arrow-right-short"></i>
                                     </a>
                                 </div>
@@ -908,8 +910,10 @@
                                     <div class="swiper-wrapper">
                                         <div class="swiper-slide">
                                             <a href="#acme-studio" class="project-card">
-                                                <div class="project-media" role="img" aria-label="Acme Studio Project Preview">
-                                                    <img src="assets/img/placeholders/600x600.svg" alt="Acme Studio Project Preview">
+                                                <div class="project-media" role="img"
+                                                    aria-label="Acme Studio Project Preview">
+                                                    <img src="assets/img/placeholders/600x600.svg"
+                                                        alt="Acme Studio Project Preview">
                                                 </div>
                                                 <h2 class="project-title">Acme Studio 1</h2>
                                                 <div class="project-tags">
@@ -924,9 +928,10 @@
                                             <a href="#acme-studio" class="project-card">
                                                 <div class="project-media" role="img"
                                                     aria-label="Acme Studio Project Preview">
-                                                    <img src="assets/img/placeholders/600x600.svg" alt="Acme Studio Project Preview">
+                                                    <img src="assets/img/placeholders/600x600.svg"
+                                                        alt="Acme Studio Project Preview">
                                                 </div>
-                                                <h2 class="project-title">Acme Studio</h2>
+                                                <h2 class="project-title">Acme Studio 2</h2>
                                                 <div class="project-tags">
                                                     <span>WEB DEVELOPMENT,</span>
                                                     <span>DESIGN,</span>
@@ -939,7 +944,8 @@
                                             <a href="#acme-studio" class="project-card">
                                                 <div class="project-media" role="img"
                                                     aria-label="Acme Studio Project Preview">
-                                                    <img src="assets/img/placeholders/600x600.svg" alt="Acme Studio Project Preview">
+                                                    <img src="assets/img/placeholders/600x600.svg"
+                                                        alt="Acme Studio Project Preview">
                                                 </div>
                                                 <h2 class="project-title">Acme Studio 3</h2>
                                                 <div class="project-tags">
@@ -1162,14 +1168,13 @@
 
                                             <!-- Center Text -->
                                             <text x="90" y="54" text-anchor="middle" font-family="sans-serif"
-                                                font-size="8.2" font-weight="700" letter-spacing="0.4">PLACEHOLDER
-                                                TITLE</text>
+                                                font-size="8.2" font-weight="700" letter-spacing="0.4">DIGITAL INNOVATION</text>
                                             <text x="90" y="76" text-anchor="middle" font-family="sans-serif"
                                                 font-size="21" font-weight="800" letter-spacing="0.5">AWARD</text>
                                             <text x="90" y="97" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">BADGE</text>
-                                            <text x="90" y="114" text-anchor="middle" font-family="sans-serif"
-                                                font-size="11" font-weight="700">Year</text>
+                                                font-size="21" font-weight="300" letter-spacing="0.5">WINNER</text>
+                                            <text x="90" y="125" text-anchor="middle" font-family="sans-serif"
+                                                font-size="13" font-weight="400" letter-spacing="0.5">2026</text>
                                         </svg>
                                     </div>
                                     <div class="award-content">
@@ -1232,14 +1237,13 @@
                                             <ellipse cx="135" cy="27" rx="6" ry="2.5" transform="rotate(165 135 27)" />
 
                                             <text x="90" y="54" text-anchor="middle" font-family="sans-serif"
-                                                font-size="8.2" font-weight="700" letter-spacing="0.4">PLACEHOLDER
-                                                TITLE</text>
+                                                font-size="8.2" font-weight="700" letter-spacing="0.4">OUTSTANDING DESIGN</text>
                                             <text x="90" y="76" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">AWARD</text>
+                                                font-size="21" font-weight="800" letter-spacing="0.5">WEB</text>
                                             <text x="90" y="97" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">BADGE</text>
+                                                font-size="14" font-weight="300" letter-spacing="0.5">EXCELLENCE</text>
                                             <text x="90" y="114" text-anchor="middle" font-family="sans-serif"
-                                                font-size="11" font-weight="700">Year</text>
+                                                font-size="11" font-weight="700">2025</text>
                                         </svg>
                                     </div>
                                     <div class="award-content">
@@ -1302,14 +1306,13 @@
                                             <ellipse cx="135" cy="27" rx="6" ry="2.5" transform="rotate(165 135 27)" />
 
                                             <text x="90" y="54" text-anchor="middle" font-family="sans-serif"
-                                                font-size="8.2" font-weight="700" letter-spacing="0.4">PLACEHOLDER
-                                                TITLE</text>
+                                                font-size="8.2" font-weight="700" letter-spacing="0.4">CREATIVE EXCELLENCE</text>
                                             <text x="90" y="76" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">AWARD</text>
+                                                font-size="21" font-weight="800" letter-spacing="0.5">BEST</text>
                                             <text x="90" y="97" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">BADGE</text>
+                                                font-size="18" font-weight="300" letter-spacing="0.5">REBRAND</text>
                                             <text x="90" y="114" text-anchor="middle" font-family="sans-serif"
-                                                font-size="11" font-weight="700">Year</text>
+                                                font-size="11" font-weight="700">2025</text>
                                         </svg>
                                     </div>
                                     <div class="award-content">
@@ -1372,14 +1375,13 @@
                                             <ellipse cx="135" cy="27" rx="6" ry="2.5" transform="rotate(165 135 27)" />
 
                                             <text x="90" y="54" text-anchor="middle" font-family="sans-serif"
-                                                font-size="8.2" font-weight="700" letter-spacing="0.4">PLACEHOLDER
-                                                TITLE</text>
+                                                font-size="8.2" font-weight="700" letter-spacing="0.4">AGENCY YEAR</text>
                                             <text x="90" y="76" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">AWARD</text>
+                                                font-size="21" font-weight="800" letter-spacing="0.5">TOP</text>
                                             <text x="90" y="97" text-anchor="middle" font-family="sans-serif"
-                                                font-size="21" font-weight="800" letter-spacing="0.5">BADGE</text>
+                                                font-size="18" font-weight="300" letter-spacing="0.5">CREATIVE</text>
                                             <text x="90" y="114" text-anchor="middle" font-family="sans-serif"
-                                                font-size="11" font-weight="700">Year</text>
+                                                font-size="11" font-weight="700">2024</text>
                                         </svg>
                                     </div>
                                     <div class="award-content">
@@ -1765,7 +1767,7 @@
                                                     <div class="col-lg-4 col-md-5">
                                                         <div class="testimonial-media-box">
                                                             <img src="https://placehold.co/265x375"
-                                                                alt="Ramzy Mansour - CEO, AgencyPro World LLC">
+                                                                alt="Hazem Attef - Marketing Director,Lumora">
                                                         </div>
                                                     </div>
 
@@ -1823,7 +1825,7 @@
                                                     <div class="col-lg-4 col-md-5">
                                                         <div class="testimonial-media-box">
                                                             <img src="https://placehold.co/265x375"
-                                                                alt="Ramzy Mansour - CEO, AgencyPro World LLC">
+                                                                alt="Shahd Ali - Founder, Bloom & Co">
                                                         </div>
                                                     </div>
 
@@ -1984,10 +1986,10 @@
                                             <span class="blog-card-category">DESIGN</span>
                                             <span class="blog-card-date"> - OCT 09,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">7 Web Design Trends Worth Following in
+                                        <a href="blog-single.html" class="blog-card-title">7 Web Design Trends Worth Following in
                                             2027</a>
                                         <div class="blog-card-footer">
-                                            <a href="#" class="blog-card-link">
+                                            <a href="blog-single.html" class="blog-card-link">
                                                 <span>READ MORE</span>
                                                 <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
                                                     xmlns="http://www.w3.org/2000/svg">
@@ -2009,10 +2011,10 @@
                                             <span class="blog-card-category">BRANDING</span>
                                             <span class="blog-card-date"> - OCT 23,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">Why a Consistent Identity Builds Customer
+                                        <a href="blog-single.html" class="blog-card-title">Why a Consistent Identity Builds Customer
                                             Trust</a>
                                         <div class="blog-card-footer">
-                                            <a href="#" class="blog-card-link">
+                                            <a href="blog-single.html" class="blog-card-link">
                                                 <span>READ MORE</span>
                                                 <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
                                                     xmlns="http://www.w3.org/2000/svg">
@@ -2032,12 +2034,12 @@
                                     <div class="blog-card-body">
                                         <div class="blog-card-meta">
                                             <span class="blog-card-category">MARKETING</span>
-                                            <span class="blog-card-date"> - Nov 6,2026</span>
+                                            <span class="blog-card-date"> - Nov 06,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">How to Turn Website Visitors Into Loyal
+                                        <a href="blog-single.html" class="blog-card-title">How to Turn Website Visitors Into Loyal
                                             Clients</a>
                                         <div class="blog-card-footer">
-                                            <a href="#" class="blog-card-link">
+                                            <a href="blog-single.html" class="blog-card-link">
                                                 <span>READ MORE</span>
                                                 <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
                                                     xmlns="http://www.w3.org/2000/svg">
@@ -2059,10 +2061,10 @@
                                             <span class="blog-card-category">DEVELOPMENT</span>
                                             <span class="blog-card-date"> - Nov 20,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">Five Simple Ways to Speed Up Your
+                                        <a href="blog-single.html" class="blog-card-title">Five Simple Ways to Speed Up Your
                                             Website</a>
                                         <div class="blog-card-footer">
-                                            <a href="#" class="blog-card-link">
+                                            <a href="blog-single.html" class="blog-card-link">
                                                 <span>READ MORE</span>
                                                 <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
                                                     xmlns="http://www.w3.org/2000/svg">
@@ -2082,11 +2084,11 @@
                                     <div class="blog-card-body">
                                         <div class="blog-card-meta">
                                             <span class="blog-card-category">UX/UI</span>
-                                            <span class="blog-card-date"> - Dec 4,2026</span>
+                                            <span class="blog-card-date"> - Dec 04,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">Designing Dark Mode That Feels Natural</a>
+                                        <a href="blog-single.html" class="blog-card-title">Designing Dark Mode That Feels Natural</a>
                                         <div class="blog-card-footer">
-                                            <a href="#" class="blog-card-link">
+                                            <a href="blog-single.html" class="blog-card-link">
                                                 <span>READ MORE</span>
                                                 <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
                                                     xmlns="http://www.w3.org/2000/svg">
@@ -2108,10 +2110,10 @@
                                             <span class="blog-card-category">STRATEGY</span>
                                             <span class="blog-card-date"> - Dec 18,2026</span>
                                         </div>
-                                        <a href="#" class="blog-card-title">What to Prepare Before Starting a
+                                        <a href="blog-single.html" class="blog-card-title">What to Prepare Before Starting a
                                             Redesign</a>
                                         <div class="blog-card-footer">
-                                            <a href="#" class="blog-card-link">
+                                            <a href="blog-single.html" class="blog-card-link">
                                                 <span>READ MORE</span>
                                                 <svg width="15" height="10" viewBox="0 0 15 10" fill="none"
                                                     xmlns="http://www.w3.org/2000/svg">
@@ -2145,7 +2147,7 @@
                                     <div class="col-sm-6">
                                         <h3 class="footer-label">CONTACT US</h3>
                                         <p class="footer-text">
-                                            Phone: <a href="tel:+123456789">+(123) 456 789</a><br>
+                                            Phone: <a href="tel:+20123456789">+20 123 456 789</a><br>
                                             Email: <a href="mailto:hello@example.com">hello@example.com</a>
                                         </p>
                                     </div>
@@ -2175,7 +2177,7 @@
                     <div class="container">
                         <div class="row align-items-center gy-3">
                             <div class="col-lg-4 text-center text-lg-start">
-                                <span>All Rights Reserved &copy; 2026 by Ahmed Elsewailky</span>
+                                <span>All Rights Reserved &copy; 2026 by <a href="https://github.com/ahmedelsewailky" target="_blank" rel="noopener noreferrer">Ahmed Elsewailky</a></span>
                             </div>
 
                             <div class="col-lg-3 text-center">
@@ -2213,11 +2215,11 @@
 
                             <div class="col-lg-5">
                                 <ul class="footer-nav">
-                                    <li><a href="#">HOME</a></li>
-                                    <li><a href="#">ABOUT</a></li>
-                                    <li><a href="#">SERVICES</a></li>
-                                    <li><a href="#">BLOG</a></li>
-                                    <li><a href="#">CONTACT</a></li>
+                                    <li><a href="home-1.html">HOME</a></li>
+                                    <li><a href="about.html">ABOUT</a></li>
+                                    <li><a href="services.html">SERVICES</a></li>
+                                    <li><a href="blog.html">BLOG</a></li>
+                                    <li><a href="contact.html">CONTACT</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -2252,23 +2254,25 @@
 
                 <h3 class="offcanvas-title">Get in touch</h3>
 
-                <p>Have a question, a partnership idea, or hunting for a thoughtful everyday staple? Reach out—we’d love
+                <p>Have a question, a partnership idea, or Looking to launch a product, refresh your brand, or build a
+                    custom web platform?
+                    Reach out—we’d love
                     to chat.</p>
 
                 <div class="contact-info-items">
                     <div class="contact-item">
                         <span class="item-label">Email</span>
-                        <span class="item-value">hello@example.com</span>
+                        <a href="mailto:hello@example.com" class="item-value">hello@example.com</a>
                     </div>
 
                     <div class="contact-item">
                         <span class="item-label">Phone Number</span>
-                        <span class="item-value">(+20) 123-456-789</span>
+                        <a href="tel:+20123456789" class="item-value">+20 123 456 789</a>
                     </div>
 
                     <div class="contact-item">
                         <span class="item-label">Address</span>
-                        <span class="item-value">123 creative street, cairo, egypt</span>
+                        <span class="item-value">15th Street, Fifth Settlement, New Cairo, Egypt</span>
                     </div>
                 </div>
             </div>
