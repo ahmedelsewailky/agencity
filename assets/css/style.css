@@ -3003,14 +3003,14 @@ body.dark-theme .setting-action-btn:hover {
     right: 0;
     bottom: 0;
     height: 4px;
-    background: var(--white);
+    background: var(--accent);
 }
 
 .preloader-progress-bar {
     display: block;
     width: 100%;
     height: 100%;
-    background: white;
+    background: var(--white);
     transform: scaleX(0);
     transform-origin: left;
 }
