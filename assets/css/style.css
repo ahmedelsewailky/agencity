@@ -112,8 +112,9 @@ a {
     background: linear-gradient(to bottom, rgb(232 117 80 / 5%) 0%, transparent 100%);
 }
 
-.ti {
-    font-size: 24px;
+.bi {
+    font-size: 20px;
+    line-height: 0;
 }
 /* =============================================================================    TOPBAR ===== */
 .topbar {
@@ -632,7 +633,12 @@ textarea:focus::placeholder {
 
 .btn:has(svg):hover svg,
 .btn:has(i):hover i {
-    transform: rotate(45deg);
+    transform: translateX(-2px);
+}
+
+[dir=rtl] .btn:has(svg):hover svg,
+[dir=rtl] .btn:has(i):hover i {
+    transform: translateX(2px) scaleX(-1);
 }
 
 .btn svg,
@@ -1194,7 +1200,7 @@ textarea:focus::placeholder {
     width: 100%;
     max-width: 245px;
     height: 295px;
-    background-color: var(--border-light);
+    background: var(--border-light) var(--bg, none) center / cover no-repeat;
 }
 
 .asterisk-decoration {
@@ -1384,14 +1390,12 @@ textarea:focus::placeholder {
     justify-content: flex-end;
     padding: 1.75rem 1.5rem;
     background-color: var(--dark);
-    background-image: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80');
+    background-image: url('/assets/img/placeholders/415x425.svg');
     background-size: cover;
     background-position: center;
     overflow: hidden;
     color: var(--white);
     z-index: 1;
-    /* margin-top: 1.75rem; */
-    /* width: 370px; */
     margin-left: auto;
     border-left: 18px solid var(--light);
     height: 100%;
@@ -1923,6 +1927,12 @@ textarea:focus::placeholder {
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.team-photo-box:hover img {
+    transform: scale(1.1);
 }
 
 .team-card-footer {
@@ -2054,9 +2064,8 @@ textarea:focus::placeholder {
     background-color: var(--accent);
     border: none;
     color: var(--dark);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    display: inline-grid;
+    place-content: center;
     transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
@@ -3040,8 +3049,8 @@ body.dark-theme .setting-action-btn:hover {
 
 [dir="rtl"] .btn-switch-text > svg,
 [dir="rtl"] .btn-switch-text > i {
-  order: 1; 
-  /* scale: -1 1; */
+  order: 1;
+  transform: scaleX(-1);
 }
 
 [dir="rtl"] .dropdown-menu::before {
