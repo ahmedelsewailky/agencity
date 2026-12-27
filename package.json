@@ -1,5 +1,26 @@
 {
   "dependencies": {
     "@tabler/icons-webfont": "^3.62.0"
+  },
+  "name": "agencity",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmedelsewailky/agencity.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ahmedelsewailky/agencity/issues"
+  },
+  "homepage": "https://github.com/ahmedelsewailky/agencity#readme",
+  "description": "",
+  "devDependencies": {
+    "html-validate": "^11.4.0"
   }
 }
