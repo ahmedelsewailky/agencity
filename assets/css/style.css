@@ -116,6 +116,7 @@ a {
     font-size: 20px;
     line-height: 0;
 }
+
 /* =============================================================================    TOPBAR ===== */
 .topbar {
     padding: 20px 0;
@@ -1092,8 +1093,8 @@ textarea:focus::placeholder {
 
 .left-visual-column {
     position: relative;
-    background-color: var(--border);
     min-height: 360px;
+    z-index: 1;
 }
 
 @media (min-width: 992px) {
@@ -1105,11 +1106,15 @@ textarea:focus::placeholder {
         content: "";
         position: absolute;
         top: 0;
-        left: 100%;
-        width: 145px;
-        height: 32px;
+        left: 0;
+        width: 135%;
+        height: 100%;
         background-color: var(--border);
-        z-index: 1;
+        background: var(--bg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        z-index: -1;
+        background-position: center;
     }
 }
 
@@ -1117,6 +1122,7 @@ textarea:focus::placeholder {
     position: relative;
     z-index: 2;
     padding: 4rem 1.5rem;
+    background: linear-gradient(to bottom, transparent 6%, white 6%);
 }
 
 @media (min-width: 992px) {
@@ -1826,7 +1832,7 @@ textarea:focus::placeholder {
 }
 
 .brands-section svg {
-  direction: ltr;
+    direction: ltr;
 }
 
 .brands-header {
@@ -1964,8 +1970,8 @@ textarea:focus::placeholder {
 .team-info-box {
     background-color: var(--bg);
     flex: 1;
-    margin-inline-start: -26px;          
-    padding-block: 0.75rem 1.25rem; 
+    margin-inline-start: -26px;
+    padding-block: 0.75rem 1.25rem;
     padding-inline: 2.65rem 1.25rem;
     display: flex;
     flex-direction: column;
@@ -3043,14 +3049,14 @@ body.dark-theme .setting-action-btn:hover {
 }
 
 [dir="rtl"] .btn-switch-text {
-  display: inline-flex;
-  align-items: center;
+    display: inline-flex;
+    align-items: center;
 }
 
-[dir="rtl"] .btn-switch-text > svg,
-[dir="rtl"] .btn-switch-text > i {
-  order: 1;
-  transform: scaleX(-1);
+[dir="rtl"] .btn-switch-text>svg,
+[dir="rtl"] .btn-switch-text>i {
+    order: 1;
+    transform: scaleX(-1);
 }
 
 [dir="rtl"] .dropdown-menu::before {
@@ -3070,16 +3076,16 @@ body.dark-theme .setting-action-btn:hover {
     border-radius: 56px 56px 0 56px;
 }
 
-[dir="rtl"]  .stat-card:nth-child(2)::before {
+[dir="rtl"] .stat-card:nth-child(2)::before {
     left: auto;
     right: 20px;
     border-radius: 66px 56px 0 56px;
 }
 
 [dir="rtl"] .odometer {
-  direction: ltr;
-  unicode-bidi: isolate;
-  display: inline-block;
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
 }
 
 [dir="rtl"] .team-card-footer {
